@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.13",
+    "version":  "5.17.14",
     "date":  "2026-12-08",
-    "note":  "新增授权注册：离线注册码(RSA-SHA256验签)+机器指纹+到期停止命令+到期前15天提示；系统设置面板加「授权注册」按钮与TCJHREG命令；修「初始系统变量」不生效",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.13/TCJH_update_5.17.13.zip",
-    "sha256":  "C7120D90317DF4956796A83967BF14108B35151E15B33AD7F5EAA9DCC499BFFC",
+    "note":  "授权注册入口移到面板 设置帮助 分类；未授权时也能打开授权窗",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.14/TCJH_update_5.17.14.zip",
+    "sha256":  "AEC1CCC73F96D85F317AA766E3085DE270929CCF30E4CA2A0930D96BA9C7FEF3",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "84F1D969616135DA1CA9F442A81F18D3E5EB74D73CB73EA7EE63200B236B7980",
+                      "sha256":  "F5EC8543E8C00D41EB6163F4F71686237CF3363EA4DCB104565A8F3FDB4A1CB1",
                       "size":  2611712
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "77200BBEC5B6D7E262936B77A7DDC7A449986474FDA1962D433AB3B75AA0E779",
+                      "sha256":  "C47CA15ABDB45A0714E71D7E465D926105E6DB8902F8F6ACB8C8D0970EB97F72",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "AA373B030D23DA3BBF221555DB8539B27636CFA2CDB5FB31544D4A4063DE8161",
+                      "sha256":  "82B60970089D0E0B723407772C30003A524AD7D5EC5CFCBFC5C875636FDA7040",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "06ECBA811D5840B07772BF339D691C844360E2D8D18AD44582DCBFAEB573B0C1",
+                      "sha256":  "19ABCB3E3939F91A8C4868257D947A9E31E2A1D1559B227055DB91AC43EA2783",
                       "size":  80384
                   },
                   {
