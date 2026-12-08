@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.11",
+    "version":  "5.17.13",
     "date":  "2026-12-08",
-    "note":  "手动检查失败弹窗；自动检查失败只写日志",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.11/TCJH_update_5.17.11.zip",
-    "sha256":  "612870C1654762089BE93860C08713F10FCA9E69B8C710EB2CDDBA2439FE8C59",
+    "note":  "新增授权注册：离线注册码(RSA-SHA256验签)+机器指纹+到期停止命令+到期前15天提示；系统设置面板加「授权注册」按钮与TCJHREG命令；修「初始系统变量」不生效",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.13/TCJH_update_5.17.13.zip",
+    "sha256":  "C7120D90317DF4956796A83967BF14108B35151E15B33AD7F5EAA9DCC499BFFC",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "DE792D4BA337FC93D6A566DBD80BCDE0EC4D2851AFBE123128DB0AF6894F994B",
-                      "size":  2602496
+                      "sha256":  "84F1D969616135DA1CA9F442A81F18D3E5EB74D73CB73EA7EE63200B236B7980",
+                      "size":  2611712
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "87E070412F9EE9C4EEFE4D21D7E234A2E0D7978FAC9A2BED1AA3D9AC14590555",
+                      "sha256":  "77200BBEC5B6D7E262936B77A7DDC7A449986474FDA1962D433AB3B75AA0E779",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "D5AFFE9D651990834F64CFEAB1C24791CECADC6484F43E863506AC52B9BAE83C",
+                      "sha256":  "AA373B030D23DA3BBF221555DB8539B27636CFA2CDB5FB31544D4A4063DE8161",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "08D33A6A88D6C8C02E7EE6B36F9E8586C15F50FB9C5E6BAC001F67CFF87CF509",
+                      "sha256":  "06ECBA811D5840B07772BF339D691C844360E2D8D18AD44582DCBFAEB573B0C1",
                       "size":  80384
                   },
                   {
