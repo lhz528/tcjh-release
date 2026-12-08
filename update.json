@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.19",
-    "date":  "2026-12-08",
-    "note":  "下载也加超时（20 秒连接 / 60 秒无数据 / 15 分钟总时限）并记录进度，网络慢也不会永远卡住；5.17.18 检测更新按钮修复（设置帮助）+ 内部目录与程序 DLL 隐藏并用 EFS 加密",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.19/TCJH_update_5.17.19.zip",
-    "sha256":  "AD4DDC6B9BF4433E3023A685802CD6E587C8433FFDCF694643D567AA20087E55",
+    "version":  "5.17.20",
+    "date":  "2026-12-09",
+    "note":  "授权加时间回拨防护（记住见过的最晚时间，回拨超过 1 天即锁定并弹窗说明；管理员新注册码可解锁）；批量出图更新到 v1.2.36",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.20/TCJH_update_5.17.20.zip",
+    "sha256":  "88C8CB61D912F7BBA526006330F57FA20571B9565E3E641D1D954C2D3F0E5E36",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "4DF5418A0A8F802D76BE920D4BBE9B328B671AE7E4C726170962E1CA9E6575F8",
-                      "size":  2615296
+                      "sha256":  "6F60052CA4452CECEEE63C2B7B299CCBAAC23322F9F81C5DB36059B48AA201A2",
+                      "size":  2616320
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "119AA39BDE233F234765A7D0BF88697639EA334577B9EA47A529BA7E9964E6E9",
+                      "sha256":  "0B9A513CE1871B4175C4E5170BA726EE32BB0F71980EA0E05D4401A764F36520",
                       "size":  69120
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "9CBBDCC3D6D8E4C505E2126A041821AFA593AA480A47067A18CF071F8A67BD0A",
-                      "size":  1219584
+                      "sha256":  "FDE8EEC8EC24696EF3D48A149758A1D4ABB31BE7C5BAC881501F6BD5650CB602",
+                      "size":  1234944
                   },
                   {
                       "path":  "Plugins/Z263Tool.dll",
