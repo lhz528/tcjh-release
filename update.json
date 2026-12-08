@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.02",
+    "version":  "5.17.03",
     "date":  "2026-12-08",
-    "note":  "澶稿厠/GitHub 鍙岄€氶亾棣栧彂锛氳嚜鍔ㄦ洿鏂版簮杩佺Щ鍒扮鏈?Release",
-    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848089938",
-    "sha256":  "73E60CAC77DDA0449FEBF8C6467BFE839DD534BD01EAED06B8FDA869A87E183C",
+    "note":  "自动更新正式接入 GitHub Releases（私有仓库走令牌）；清理遗留 .bak；修 contents 接口 Accept",
+    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848164915",
+    "sha256":  "A62BE26F5AFDA2A3DC29E5CFD506E24F9AE4BF5B1F7FD1C120C988F344022F0D",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "6A7D38B59CEBF3F055B14845279144E28B1BA0A60B933B98C0AE4B1648C38AAF",
-                      "size":  2598400
+                      "sha256":  "027722D0AD87F756B031B9F220D186090FC5EAF71F190DC4BB3F28D21ACE7B78",
+                      "size":  2599424
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "3A87EFC8B6923A64DCC873CFD4497C0CCF8A9E7E17FDD891DB79B04386307FC5",
+                      "sha256":  "54D21C6BF9075567D1B8FC3916FAC425BB18B29C9BC139978CBB7F1F25964A6C",
                       "size":  69120
                   },
                   {
@@ -21,13 +21,13 @@
                       "size":  711952
                   },
                   {
-                      "path":  "Modules\\Wall\\TCJH.Modules.Wall.dll",
+                      "path":  "Modules/Wall/TCJH.Modules.Wall.dll",
                       "sha256":  "2C09C53BB2017755A4420D23B6088F9D471B9E33A8ADDA2E0D1961E91A2A6F88",
                       "size":  6144
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "4D4BD8FAD73BEF81333303D93C606145B5691EC099516B9E0606F43CD861634B",
+                      "sha256":  "3C9AE0470246C22D4DD949AB2763A01E5E67B8D4BDFB78B34311662B2604BA33",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "ECFF707518B30A42E1733F54FE72F6499B3186EA58F5363EFA686C7A0B61EF95",
+                      "sha256":  "54D05AA9BD33CDEF0E6D90C639239E1DB3D755A42B07529988A48B554103C7D1",
                       "size":  80384
                   },
                   {
@@ -64,6 +64,11 @@
                       "path":  "Plugins/ZwAutoBak.dll",
                       "sha256":  "9FAC12BE521A599DE43653AC540AA88476773EB143613986638BFB0B80F2B7FE",
                       "size":  41984
+                  },
+                  {
+                      "path":  "Lib/说明.txt",
+                      "sha256":  "7E5B6A9ABBFC381DE865D4E8FE4AC7167ADA114CE5E6BC6DF0DB8EA65B98E143",
+                      "size":  1721
                   }
               ]
 }
