@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.08",
+    "version":  "5.17.11",
     "date":  "2026-12-08",
-    "note":  "自动更新失败也弹窗，并写明失败原因",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.08/TCJH_update_5.17.08.zip",
-    "sha256":  "46318CF11B4C957CE7F94E97F735A1C7B1E05518C38514FA45042182DF09EC37",
+    "note":  "手动检查失败弹窗；自动检查失败只写日志",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.11/TCJH_update_5.17.11.zip",
+    "sha256":  "612870C1654762089BE93860C08713F10FCA9E69B8C710EB2CDDBA2439FE8C59",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "BD5E6FC813D762EE8EF11E6722162CF4C18905663D6EA301CEAB2D42DAB36832",
+                      "sha256":  "DE792D4BA337FC93D6A566DBD80BCDE0EC4D2851AFBE123128DB0AF6894F994B",
                       "size":  2602496
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "08794F1400D6903D3DC60CD60BD0C11DAC43D497D4CDDC8C5D9D50E8B85DE233",
+                      "sha256":  "87E070412F9EE9C4EEFE4D21D7E234A2E0D7978FAC9A2BED1AA3D9AC14590555",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "3C661EE6E603E8FA17A45AE55D73712B3D53C2BD726C363F6C5ACEAB684D4C30",
+                      "sha256":  "D5AFFE9D651990834F64CFEAB1C24791CECADC6484F43E863506AC52B9BAE83C",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "4797677DEDF989592F2119A1C69904287D987227737252174F68012C7B774342",
+                      "sha256":  "08D33A6A88D6C8C02E7EE6B36F9E8586C15F50FB9C5E6BAC001F67CFF87CF509",
                       "size":  80384
                   },
                   {
