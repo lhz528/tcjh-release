@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.16",
+    "version":  "5.17.17",
     "date":  "2026-12-08",
-    "note":  "未注册也照常显示面板，只拦小项点击与 T 号快捷键（授权闸门移到脚本装载处）",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.16/TCJH_update_5.17.16.zip",
-    "sha256":  "D5E66D4A45D6853F24F149ED67F1FE20D9EFFC85B6AB5CB66C9FCF0CADB683FD",
+    "note":  "设置帮助新增「检测更新」按钮；手动检查：已是最新弹窗列版本号、有新版本弹窗、失败弹窗写原因",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.17/TCJH_update_5.17.17.zip",
+    "sha256":  "D7DCAE33A9B6B56B1F044A5F282B74F01F3DE251118A450D1F543A41B01DF043",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "60F4D410595AECE3D2FFF9EEFD0391B06EC0AE99FD833435BCFE0D9A52EDDE5F",
-                      "size":  2612224
+                      "sha256":  "02EAE78F5927C6805A145A055B3AA66BB302743A8458D5F705F901D21A363481",
+                      "size":  2698752
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "3FFA651907C81A862C55B094B0D15056F1981F83227DD0883287F06D2CD0D348",
+                      "sha256":  "9AA63440A74018A71576BC43EE0CA21F613F14F8D19B7CB82EC291D73DD02AB3",
                       "size":  69120
                   },
                   {
