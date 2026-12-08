@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.17",
+    "version":  "5.17.18",
     "date":  "2026-12-08",
-    "note":  "设置帮助新增「检测更新」按钮；手动检查：已是最新弹窗列版本号、有新版本弹窗、失败弹窗写原因",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.17/TCJH_update_5.17.17.zip",
-    "sha256":  "D7DCAE33A9B6B56B1F044A5F282B74F01F3DE251118A450D1F543A41B01DF043",
+    "note":  "检测更新按钮（设置帮助）修复：手动检查带超时、后台线程兜底、25 秒看门狗，失败一定弹原因；内部目录与程序 DLL 隐藏+EFS 加密",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.18/TCJH_update_5.17.18.zip",
+    "sha256":  "0A4896D8CC654A2EDC498CCC0393A7FE03BC2AA9699CF5D428831B2D97D7F0A4",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "02EAE78F5927C6805A145A055B3AA66BB302743A8458D5F705F901D21A363481",
-                      "size":  2698752
+                      "sha256":  "1FD08D2F313DE2BFC2A7CA5AD153FDFC1BB7D27D7C9B377FF9662A815A2E9972",
+                      "size":  2614784
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "9AA63440A74018A71576BC43EE0CA21F613F14F8D19B7CB82EC291D73DD02AB3",
+                      "sha256":  "C9742EE3D8DE67EBAF1FD3F452A6C6C0523B8F945177EFCE58B05211C213CB97",
                       "size":  69120
                   },
                   {
