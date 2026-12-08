@@ -2,7 +2,7 @@
     "version":  "5.17.04",
     "date":  "2026-12-08",
     "note":  "自动更新实测：GitHub 私有仓库直连升级（TLS1.2 + 令牌 + 资产 Accept）",
-    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848172080",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.05/TCJH_update_5.17.05.zip",
     "sha256":  "F9FCECB3D08BA020D6119560AEA34750711C47AF98E64C9703B1D208E44B5A69",
     "files":  [
                   {
