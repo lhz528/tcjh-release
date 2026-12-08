@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.14",
+    "version":  "5.17.15",
     "date":  "2026-12-08",
-    "note":  "授权注册入口移到面板 设置帮助 分类；未授权时也能打开授权窗",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.14/TCJH_update_5.17.14.zip",
-    "sha256":  "AEC1CCC73F96D85F317AA766E3085DE270929CCF30E4CA2A0930D96BA9C7FEF3",
+    "note":  "未授权提示统一指向「设置帮助 → 授权注册」；修复 Bootstrap 残留引用",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.15/TCJH_update_5.17.15.zip",
+    "sha256":  "6244B53253AC7C464CAA55152A64889033B92693C5F2DFDCA0B753E3CF8F9232",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "F5EC8543E8C00D41EB6163F4F71686237CF3363EA4DCB104565A8F3FDB4A1CB1",
+                      "sha256":  "9AAAFE6E23272DB9FE142B789EF89DB0C98379C0042BC0E9BC6F598A5538D01E",
                       "size":  2611712
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "C47CA15ABDB45A0714E71D7E465D926105E6DB8902F8F6ACB8C8D0970EB97F72",
+                      "sha256":  "EB45EC7AFD7B1940EAF590609D9B4E301C866150C4FB9CAB806261A9D0B7996A",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "82B60970089D0E0B723407772C30003A524AD7D5EC5CFCBFC5C875636FDA7040",
+                      "sha256":  "CB48F8B0F1354AFBF652A782E5DDCB0DBC708872D201C0C9F8B3FB82B4643DF9",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "19ABCB3E3939F91A8C4868257D947A9E31E2A1D1559B227055DB91AC43EA2783",
+                      "sha256":  "25E4A6DB61AF9BFE44616FA7AD25180340A8933DD4B06486AB90798EA39717E8",
                       "size":  80384
                   },
                   {
