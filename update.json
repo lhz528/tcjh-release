@@ -2,7 +2,7 @@
     "version":  "5.17.05",
     "date":  "2026-12-08",
     "note":  "公开更新源免令牌 + 清理替换残留备份",
-    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848190240",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.05/TCJH_update_5.17.05.zip",
     "sha256":  "8D22AAD6FD675955E80B27A7508665AAF2DD5DADB9250B487591F51BF2218EF2",
     "files":  [
                   {
