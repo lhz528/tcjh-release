@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.05",
+    "version":  "5.17.07",
     "date":  "2026-12-08",
-    "note":  "公开更新源免令牌 + 清理替换残留备份",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.05/TCJH_update_5.17.05.zip",
-    "sha256":  "8D22AAD6FD675955E80B27A7508665AAF2DD5DADB9250B487591F51BF2218EF2",
+    "note":  "更新提示改为弹窗（每个新版本一次）",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.07/TCJH_update_5.17.07.zip",
+    "sha256":  "B5DD81FA916DD30CEED964AEFC1F276BFF0CF8C2566A1801B69BF6F93BBB46BA",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "E1CAC60E89B5043EAFF7E52718C41E215BD760FC44DE6830515B8ABCBC03D785",
-                      "size":  2599424
+                      "sha256":  "9366BF01DB2780E26BF957274FAD402A21E4CCDEA3D7C54C98BB3580243352EC",
+                      "size":  2599936
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "4C6860942D44F54B32AB6D6AA93C3CE906B610A81706C13F715F67A20A755623",
+                      "sha256":  "E97695AE2CD6588E0985BFC320CE25B2DB94F5D08F11540F0FFF4B2EA23E31EB",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "2271C30F0666626B92A9F09C791A89C94D22186F7E2ABC4E8DD8B72B3094E294",
+                      "sha256":  "DFBC522E311E476C702B9AE0BC5E183D25A30B92F0C4F294A363D8BB3A06C80A",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "0C5849765892B8876E9BAF0D87A683C5F54E82F4618699070B1C02B881A8A1E0",
+                      "sha256":  "58E52DC94FA81FDF9717E110A61BD6303FE4A25BB2CDB8671E336A18A4D79410",
                       "size":  80384
                   },
                   {
