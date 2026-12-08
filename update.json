@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.07",
+    "version":  "5.17.08",
     "date":  "2026-12-08",
-    "note":  "更新提示改为弹窗（每个新版本一次）",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.07/TCJH_update_5.17.07.zip",
-    "sha256":  "B5DD81FA916DD30CEED964AEFC1F276BFF0CF8C2566A1801B69BF6F93BBB46BA",
+    "note":  "自动更新失败也弹窗，并写明失败原因",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.08/TCJH_update_5.17.08.zip",
+    "sha256":  "46318CF11B4C957CE7F94E97F735A1C7B1E05518C38514FA45042182DF09EC37",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "9366BF01DB2780E26BF957274FAD402A21E4CCDEA3D7C54C98BB3580243352EC",
-                      "size":  2599936
+                      "sha256":  "BD5E6FC813D762EE8EF11E6722162CF4C18905663D6EA301CEAB2D42DAB36832",
+                      "size":  2602496
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "E97695AE2CD6588E0985BFC320CE25B2DB94F5D08F11540F0FFF4B2EA23E31EB",
+                      "sha256":  "08794F1400D6903D3DC60CD60BD0C11DAC43D497D4CDDC8C5D9D50E8B85DE233",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "DFBC522E311E476C702B9AE0BC5E183D25A30B92F0C4F294A363D8BB3A06C80A",
+                      "sha256":  "3C661EE6E603E8FA17A45AE55D73712B3D53C2BD726C363F6C5ACEAB684D4C30",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "58E52DC94FA81FDF9717E110A61BD6303FE4A25BB2CDB8671E336A18A4D79410",
+                      "sha256":  "4797677DEDF989592F2119A1C69904287D987227737252174F68012C7B774342",
                       "size":  80384
                   },
                   {
