@@ -1,0 +1,69 @@
+﻿{
+    "version":  "5.17.02",
+    "date":  "2026-12-08",
+    "note":  "澶稿厠/GitHub 鍙岄€氶亾棣栧彂锛氳嚜鍔ㄦ洿鏂版簮杩佺Щ鍒扮鏈?Release",
+    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848089938",
+    "sha256":  "73E60CAC77DDA0449FEBF8C6467BFE839DD534BD01EAED06B8FDA869A87E183C",
+    "files":  [
+                  {
+                      "path":  "TCJH.Core.dll",
+                      "sha256":  "6A7D38B59CEBF3F055B14845279144E28B1BA0A60B933B98C0AE4B1648C38AAF",
+                      "size":  2598400
+                  },
+                  {
+                      "path":  "TCJH.UI.dll",
+                      "sha256":  "3A87EFC8B6923A64DCC873CFD4497C0CCF8A9E7E17FDD891DB79B04386307FC5",
+                      "size":  69120
+                  },
+                  {
+                      "path":  "Newtonsoft.Json.dll",
+                      "sha256":  "E1E27AF7B07EEEDF5CE71A9255F0422816A6FC5849A483C6714E1B472044FA9D",
+                      "size":  711952
+                  },
+                  {
+                      "path":  "Modules\\Wall\\TCJH.Modules.Wall.dll",
+                      "sha256":  "2C09C53BB2017755A4420D23B6088F9D471B9E33A8ADDA2E0D1961E91A2A6F88",
+                      "size":  6144
+                  },
+                  {
+                      "path":  "Plugins/BbrTool.dll",
+                      "sha256":  "4D4BD8FAD73BEF81333303D93C606145B5691EC099516B9E0606F43CD861634B",
+                      "size":  37376
+                  },
+                  {
+                      "path":  "Plugins/CJPL.dll",
+                      "sha256":  "580DC28E17986C44B486FCF141F0F614AF272B5980CAE32936C359B3FAB83AEF",
+                      "size":  94208
+                  },
+                  {
+                      "path":  "Plugins/NumSum.dll",
+                      "sha256":  "ECFF707518B30A42E1733F54FE72F6499B3186EA58F5363EFA686C7A0B61EF95",
+                      "size":  80384
+                  },
+                  {
+                      "path":  "Plugins/PdfSharp.Charting.dll",
+                      "sha256":  "899F362AE7C1ED52F8BE29183C73A4E1EA4D72E43305AD30A9426D69E23A79C8",
+                      "size":  80896
+                  },
+                  {
+                      "path":  "Plugins/PdfSharp.dll",
+                      "sha256":  "2FA0893C6A1A8E64342E65E5464FAD417376BD2CC984E53575F5829B07E6A067",
+                      "size":  535040
+                  },
+                  {
+                      "path":  "Plugins/PDW.Plugin.dll",
+                      "sha256":  "9CBBDCC3D6D8E4C505E2126A041821AFA593AA480A47067A18CF071F8A67BD0A",
+                      "size":  1219584
+                  },
+                  {
+                      "path":  "Plugins/Z263Tool.dll",
+                      "sha256":  "51336C15DDCA36DD05D55C2020CF359BA0FC44634893DE8E8A444932C5816FB0",
+                      "size":  19456
+                  },
+                  {
+                      "path":  "Plugins/ZwAutoBak.dll",
+                      "sha256":  "9FAC12BE521A599DE43653AC540AA88476773EB143613986638BFB0B80F2B7FE",
+                      "size":  41984
+                  }
+              ]
+}
