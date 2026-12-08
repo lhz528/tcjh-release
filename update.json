@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.15",
+    "version":  "5.17.16",
     "date":  "2026-12-08",
-    "note":  "未授权提示统一指向「设置帮助 → 授权注册」；修复 Bootstrap 残留引用",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.15/TCJH_update_5.17.15.zip",
-    "sha256":  "6244B53253AC7C464CAA55152A64889033B92693C5F2DFDCA0B753E3CF8F9232",
+    "note":  "未注册也照常显示面板，只拦小项点击与 T 号快捷键（授权闸门移到脚本装载处）",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.16/TCJH_update_5.17.16.zip",
+    "sha256":  "D5E66D4A45D6853F24F149ED67F1FE20D9EFFC85B6AB5CB66C9FCF0CADB683FD",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "9AAAFE6E23272DB9FE142B789EF89DB0C98379C0042BC0E9BC6F598A5538D01E",
-                      "size":  2611712
+                      "sha256":  "60F4D410595AECE3D2FFF9EEFD0391B06EC0AE99FD833435BCFE0D9A52EDDE5F",
+                      "size":  2612224
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "EB45EC7AFD7B1940EAF590609D9B4E301C866150C4FB9CAB806261A9D0B7996A",
+                      "sha256":  "3FFA651907C81A862C55B094B0D15056F1981F83227DD0883287F06D2CD0D348",
                       "size":  69120
                   },
                   {
