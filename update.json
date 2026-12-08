@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.03",
+    "version":  "5.17.04",
     "date":  "2026-12-08",
-    "note":  "自动更新正式接入 GitHub Releases（私有仓库走令牌）；清理遗留 .bak；修 contents 接口 Accept",
-    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848164915",
-    "sha256":  "A62BE26F5AFDA2A3DC29E5CFD506E24F9AE4BF5B1F7FD1C120C988F344022F0D",
+    "note":  "自动更新实测：GitHub 私有仓库直连升级（TLS1.2 + 令牌 + 资产 Accept）",
+    "zip":  "https://api.github.com/repos/lhz528/tcjh-release/releases/assets/848172080",
+    "sha256":  "F9FCECB3D08BA020D6119560AEA34750711C47AF98E64C9703B1D208E44B5A69",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "027722D0AD87F756B031B9F220D186090FC5EAF71F190DC4BB3F28D21ACE7B78",
+                      "sha256":  "FA88A8E8AD9AF5EF1CC16AB4523A8DD2C813849321BA0560FC0104DEFE2050F9",
                       "size":  2599424
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "54D21C6BF9075567D1B8FC3916FAC425BB18B29C9BC139978CBB7F1F25964A6C",
+                      "sha256":  "EA910091220CC405BC1295646C089CCBBE65938A6D1E289178B02666E1572C88",
                       "size":  69120
                   },
                   {
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "Plugins/BbrTool.dll",
-                      "sha256":  "3C9AE0470246C22D4DD949AB2763A01E5E67B8D4BDFB78B34311662B2604BA33",
+                      "sha256":  "005739A29295BCF6EC02B827AC6CBF572788DC4C4F7F46CB5615B1868B9A35FB",
                       "size":  37376
                   },
                   {
@@ -37,7 +37,7 @@
                   },
                   {
                       "path":  "Plugins/NumSum.dll",
-                      "sha256":  "54D05AA9BD33CDEF0E6D90C639239E1DB3D755A42B07529988A48B554103C7D1",
+                      "sha256":  "495DBE99DD5FDD4597F463736FF3EB539A38BD85B13DC5AE7D489F8B4ADF5981",
                       "size":  80384
                   },
                   {
