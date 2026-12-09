@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.10",
+    "version":  "5.18.11",
     "date":  "2026-12-10",
-    "note":  "面板改为 ZRX 停靠条：不再被图形修复管理器挤成小条，宽度 119 与卓越一致；TCJH 命令可整条隐藏/显示",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.10/TCJH_update_5.18.10.zip",
-    "sha256":  "568C83E8D1F480BBF47A493402D1F4715FC0CE27E7459AC567CA3430CF27E0E3",
+    "note":  "2026 版另有专用停靠条（TCJH.Dock26.zrx），2024/2026 各自加载自己那份；面板仍为满高停靠条，宽度与卓越一致",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.11/TCJH_update_5.18.11.zip",
+    "sha256":  "A1B26B4AC2E1DDD2A7EA081412ECD66FC6B089540AB41A49FDD084B2EBB70792",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "FEF74CC85017CE3145AECD10A28D3517B5A9FBBF094794114474F36A91D1FC7D",
+                      "sha256":  "F3CD123C025D810BDA586F1A66A74593C57FEFB9F0BA47602A93255682B91615",
                       "size":  2623488
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "C90956710386CC51726F3E631615076D365E3CDD02C9DAF304C9FBBA2694D696",
-                      "size":  74752
+                      "sha256":  "33608480EC38111AE5ED3CBA11DA5F291459418A3C96ABDD3DED3805C83C03AF",
+                      "size":  75264
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -71,10 +71,15 @@
                       "size":  110592
                   },
                   {
+                      "path":  "TCJH.Dock26.zrx",
+                      "sha256":  "DEF249A3A48A52314310DBCEB3A9DADDDE9357569120CDE4E6292879C13E48B7",
+                      "size":  110592
+                  },
+                  {
                       "path":  "Lib/说明.txt",
                       "sha256":  "7E5B6A9ABBFC381DE865D4E8FE4AC7167ADA114CE5E6BC6DF0DB8EA65B98E143",
                       "size":  1721
                   }
               ],
-    "sig":  "KHVJcdL+7SYg0l1My7x2ojPTSIF4+jcF6QpITJhK4DMWIXyBwJo4+N5HAIAfTsh0Ykj/ZBIX921TExJwNXb76OjMQszMxjJD22lqz5vxro338E/2iUv/+p8gdy0pc3XofGtuzKtJnItGTuVUVmU+UFQ+sVPqSp/F7nsQtO2Q53D/UTkbc4pdgHNn+ftKcNLLqyKw/IuqHEnfeK7cddzuMZ9fbwpnSlW74iHmlndEhReHPuoEhoaN5hQ8Y12nIIW80gUKmB72gKbkn5YpmEUWPKe2+FpZoAm7I1ON4F7H7LOCC1aB+kya1pzeGqKXy0T2NLDQJH+TmIyqjnHcV4fhpg=="
+    "sig":  "dRsGgl9ifx3ARZOX9dLxbLCSljY/FOhnjUL4RclLBWzIV/wHGIXerG9X+WsC+9qSsgJLEnispzfVbVwg0mB+QvVi8kw2mG/yNfpeT5+phehWZwJ70HaDCwqxMx6n+S5xQ3S7GaLaDttHn7vEkbaxrk0u+oWe9UTOQ3mNDRR4IVLboVbttY0tMPBJ5U9bdDodeFb091utLtlA/94HgsYlG/N2gDjNaA3ZX0Q6ythspvr/V4oiAZpzOPRnuPMwqt8bRCpzcV2LanTrrzNnHgsasBWW5KWOoK2k5w+w1aKA/xAZ7uWAkXIBbTQ4AJ8Ewh+vlSBwq2YcUpEvv3R5ZsZpVQ=="
 }
