@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.04",
+    "version":  "5.18.06",
     "date":  "2026-12-09",
-    "note":  "左侧停靠带被别的调色板占住时，面板不再被压成小条，自动以 240 宽浮窗显示；图库与符号索引插入块改为两点定位（第一点定位置，移动时绕基点实时旋转，第二点定方向）",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.04/TCJH_update_5.18.04.zip",
-    "sha256":  "741F54BC155737D8456B9C303D5DE9770738873823D9935376485AC297F257F2",
+    "note":  "面板被图形修复管理器挤占时自动收起，不再压绘图区；两点定位插入块（图库/符号索引）",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.06/TCJH_update_5.18.06.zip",
+    "sha256":  "B1FB5763139C4D650D4CA043B02990F900F9EE1CC2DE6F9F57FAEF62B6F14142",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "891CF328FC62E16AB94A5F2F22E5766D8E39CBBA7AEB3CA028F4133C0E0F79C5",
+                      "sha256":  "C6836844B2635120075CDFC1D4ACC730D75F75DBA25B350600AC692A0C8E291E",
                       "size":  2622464
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "EB1284C6582D2B5755F94366FCC85E15A042109C95F9AD8D91F26B47866B5D0D",
-                      "size":  70144
+                      "sha256":  "9BE115A2975F8A791B641AE6FC1F021131EE3E798EF0DC6896E677BE14813579",
+                      "size":  69632
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -71,5 +71,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "bdOEnNJx5eu9/Bo0zpEt/U8VnVtTrJR3fusrAWxCE6NA0B16qXVkDrPDYfhdG1s6A4UXE40ZtXfSJNLVawOtLyxaXTyntJP3McSwnyT6n6SLMrb6TEB/crFMiKPVTFFsjR2b345DYTLxqC/sZ1zFEKZZtmMR/82zgrN4p2SGi6HRE+btO8eCIwUDqf06NG0pBLerZ8DLJRBET3NFUOdp99ZwPvQ2LRcTtfXGoooiO8b6o6rGwJni7FdpRYkGxL/IFKSXLc1mqpZU70GGVCqWmru9bwsWDVtdvDMKFoACnOMEbfkIon8Sv6V6NHwG2jimKADgdXuq5Gg2p7G1kblX0g=="
+    "sig":  "cTPE9+CTkgnGyMHHteClnhVvLMvT66+Hu2mbTCvAaDR5tnFpyJ2QV0WIg49fSZ2D0VCWrKr9QQDsq7fxbO0CMQodHCviLjBTx7uaj9rwLzGp970PAi8aoB4Z4fRbiIx7CIlzV70ubq+O+XGV5US7ft0PjrgvEQN2uYLLRYXuQKqyn8XjNQ1tZU+e3rJxUuk1BGcEDj2xGugDFHSHZ65dftTA3rUtmnGAUCsHU9eHZVo4OG1CixP5Oe2S1EE2zsq0v77EbGcUcOF5rYSrHuoh+PL+BYGOdq9O+qGhEnaZOaTC31uxa1tFXqtC/Mr66E6/X+RTueaPXQrlLexZFsPuGg=="
 }
