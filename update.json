@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.09",
-    "date":  "2026-12-09",
-    "note":  "新建图形时面板被关掉会自动弹回；面板被图形修复管理器挤占时自动收起",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.09/TCJH_update_5.18.09.zip",
-    "sha256":  "780F5A50EB35F2025D104D47F1CDCD1FBE6D9CEE2FDE139B6BBC3FF8EF7FEC68",
+    "version":  "5.18.10",
+    "date":  "2026-12-10",
+    "note":  "面板改为 ZRX 停靠条：不再被图形修复管理器挤成小条，宽度 119 与卓越一致；TCJH 命令可整条隐藏/显示",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.10/TCJH_update_5.18.10.zip",
+    "sha256":  "7AE4DA7DA2149FA47AEE2E0E33B9DD462AC73496FA4D4B481EA8228F1746F708",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "30AA5D1E306CC8410D1EAE8949B07D8F468D540D011A21561F2ED3CD8A155CAC",
+                      "sha256":  "FEF74CC85017CE3145AECD10A28D3517B5A9FBBF094794114474F36A91D1FC7D",
                       "size":  2623488
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "940AE2D54BDF285403CF5CA75E155DED2205675469EA59411AA55ED7357C8219",
-                      "size":  69632
+                      "sha256":  "C90956710386CC51726F3E631615076D365E3CDD02C9DAF304C9FBBA2694D696",
+                      "size":  74752
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -71,5 +71,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "cknApOkru7LMOK4BR5/Appz9tMv1yk/jUCUEvCL8kjdQCnnL142SK9uLp14aKvJhQigNCoSpAfEsDVHf+GlHX4eaiiDCkP31jD5DzTZlLEIPsOJJRQlo+q3BCBwr3JAHl0RWLbJzt16MKw5SP2QkOM+Q72Y481gLdK9xJMaUjmWrndrzupQN6v9yL+5831uXQvvn3yvrSQbONCiA17Hcp6S8dqkCLlLVqDiduJWxRWfyxiytB4crz9NwXUUwk8fEHoW2tdd9tOpyZsPHlzQn1Clwm/eqoSpn0We8IRRJUnB/RJxs5JpNPD02EN2Y5BMVlc2fjSiWJfZTOZSZIU++aQ=="
+    "sig":  "YF6/1OYUjIFOYZcVBDNaUFZt+cWb735DmQ5PixGn1DY7uNRRUCsZGUpSXknkFuHQ13ObAbJLYfxXqP/xYFfZJUJ6NeURAn4aAXh3xG/zeiuO76w26iD/0+Et23ceyPWSeca2AKSE8GQhmquCEZcxVvyvCyc6op0GvxWPDgxnhTu9OGFC5KrUsSki9d+ESCvRHuHAFfTw8f45V+i+ovrxc6wSGa96ejB8/dz8PxtzLjXcJo2e1E4CGxeRFSE8Tcty8FHnfMp2rk4uHPRggEHEYOssN196Kv0k85klPcZZfhEUQZH0tGKOa781+PFvoZFogTfT3NjpNQNB7DxAuL1F9A=="
 }
