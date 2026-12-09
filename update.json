@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.20",
+    "version":  "5.17.21",
     "date":  "2026-12-09",
-    "note":  "授权加时间回拨防护（记住见过的最晚时间，回拨超过 1 天即锁定并弹窗说明；管理员新注册码可解锁）；批量出图更新到 v1.2.36",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.20/TCJH_update_5.17.20.zip",
-    "sha256":  "88C8CB61D912F7BBA526006330F57FA20571B9565E3E641D1D954C2D3F0E5E36",
+    "note":  "图库插入/图框套用时属性文字跟着块一起缩放，不再留在原位；自动更新下载与安装过程显示进度条窗口",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.21/TCJH_update_5.17.21.zip",
+    "sha256":  "3695466AB1386DBF9143AD9F00607F00A49D958B5EA8B56591465451F1637D11",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "6F60052CA4452CECEEE63C2B7B299CCBAAC23322F9F81C5DB36059B48AA201A2",
-                      "size":  2616320
+                      "sha256":  "FE66E2BD59E5424992556B50FE0E56C4F0D8E385AF7FC66C243D05BC1CAECAAE",
+                      "size":  2617856
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "0B9A513CE1871B4175C4E5170BA726EE32BB0F71980EA0E05D4401A764F36520",
+                      "sha256":  "F240DAE6AD7D3F24CDE7D59B76B393EADBEB0A68CBDAF29EDDBB9C5EE9FC6B04",
                       "size":  69120
                   },
                   {
