@@ -1,18 +1,18 @@
 {
-    "version":  "5.18.06",
+    "version":  "5.18.09",
     "date":  "2026-12-09",
-    "note":  "面板被图形修复管理器挤占时自动收起，不再压绘图区；两点定位插入块（图库/符号索引）",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.06/TCJH_update_5.18.06.zip",
-    "sha256":  "B1FB5763139C4D650D4CA043B02990F900F9EE1CC2DE6F9F57FAEF62B6F14142",
+    "note":  "新建图形时面板被关掉会自动弹回；面板被图形修复管理器挤占时自动收起",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.09/TCJH_update_5.18.09.zip",
+    "sha256":  "780F5A50EB35F2025D104D47F1CDCD1FBE6D9CEE2FDE139B6BBC3FF8EF7FEC68",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "C6836844B2635120075CDFC1D4ACC730D75F75DBA25B350600AC692A0C8E291E",
-                      "size":  2622464
+                      "sha256":  "30AA5D1E306CC8410D1EAE8949B07D8F468D540D011A21561F2ED3CD8A155CAC",
+                      "size":  2623488
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "9BE115A2975F8A791B641AE6FC1F021131EE3E798EF0DC6896E677BE14813579",
+                      "sha256":  "940AE2D54BDF285403CF5CA75E155DED2205675469EA59411AA55ED7357C8219",
                       "size":  69632
                   },
                   {
@@ -71,5 +71,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "cTPE9+CTkgnGyMHHteClnhVvLMvT66+Hu2mbTCvAaDR5tnFpyJ2QV0WIg49fSZ2D0VCWrKr9QQDsq7fxbO0CMQodHCviLjBTx7uaj9rwLzGp970PAi8aoB4Z4fRbiIx7CIlzV70ubq+O+XGV5US7ft0PjrgvEQN2uYLLRYXuQKqyn8XjNQ1tZU+e3rJxUuk1BGcEDj2xGugDFHSHZ65dftTA3rUtmnGAUCsHU9eHZVo4OG1CixP5Oe2S1EE2zsq0v77EbGcUcOF5rYSrHuoh+PL+BYGOdq9O+qGhEnaZOaTC31uxa1tFXqtC/Mr66E6/X+RTueaPXQrlLexZFsPuGg=="
+    "sig":  "cknApOkru7LMOK4BR5/Appz9tMv1yk/jUCUEvCL8kjdQCnnL142SK9uLp14aKvJhQigNCoSpAfEsDVHf+GlHX4eaiiDCkP31jD5DzTZlLEIPsOJJRQlo+q3BCBwr3JAHl0RWLbJzt16MKw5SP2QkOM+Q72Y481gLdK9xJMaUjmWrndrzupQN6v9yL+5831uXQvvn3yvrSQbONCiA17Hcp6S8dqkCLlLVqDiduJWxRWfyxiytB4crz9NwXUUwk8fEHoW2tdd9tOpyZsPHlzQn1Clwm/eqoSpn0We8IRRJUnB/RJxs5JpNPD02EN2Y5BMVlc2fjSiWJfZTOZSZIU++aQ=="
 }
