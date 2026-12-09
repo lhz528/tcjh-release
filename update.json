@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.00",
+    "version":  "5.18.04",
     "date":  "2026-12-09",
-    "note":  "更新源加签名校验（被改过就拒绝）、手动检查同刻只跑一次、退出后替换补日志和加密、旧备份只留 2 份、私钥移出桌面、安装器逐文件补加密、时间回拨多一处注册表记录",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.00/TCJH_update_5.18.00.zip",
-    "sha256":  "28810AD8EDA9C54BD8652CCE16C9B677BA890DBBFB5D626FAFCCF21B60C1B21E",
+    "note":  "左侧停靠带被别的调色板占住时，面板不再被压成小条，自动以 240 宽浮窗显示；图库与符号索引插入块改为两点定位（第一点定位置，移动时绕基点实时旋转，第二点定方向）",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.04/TCJH_update_5.18.04.zip",
+    "sha256":  "741F54BC155737D8456B9C303D5DE9770738873823D9935376485AC297F257F2",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "BDA2443D3099D4BB5D371B541887BC3029F16AB0699D27E0309D300688067366",
-                      "size":  2620928
+                      "sha256":  "891CF328FC62E16AB94A5F2F22E5766D8E39CBBA7AEB3CA028F4133C0E0F79C5",
+                      "size":  2622464
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "2EDD97C0D31AB230BB82E42E10B629A146B1A94FD7D03A908BAC5A539C0D6B6F",
-                      "size":  69120
+                      "sha256":  "EB1284C6582D2B5755F94366FCC85E15A042109C95F9AD8D91F26B47866B5D0D",
+                      "size":  70144
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -71,5 +71,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "uIUWprJKThrzxGnAUAl2WZk+cuTOF4EkEU9/zq0PJ8o08AenH8yF9jEj9q5U4K/Ehd+9/4DUGlA+M8SU4nbrxG1msQJKEogxdaas8t8dEP8d5F4lfnUJN9qT06qPvxe0VG1l4DPbhYRvSraGdA106AEP1ZEgPCno7pE3fuUyQE6RZJOHLpx5Eo2bEYnWlWoI/ezKUJJjJACpdB6h54cBpWGRBAiG9Z+mc6l+q/pxscB99wciGdya5u/lOsMdNc/irD7nStSFGSmgFxi33eX8J/XO9y5AkOInZXim64rIUuSTBTN4qK2bD6ge07pBGBZNKlvqTf5JrOT4CYjRcDG4Rg=="
+    "sig":  "bdOEnNJx5eu9/Bo0zpEt/U8VnVtTrJR3fusrAWxCE6NA0B16qXVkDrPDYfhdG1s6A4UXE40ZtXfSJNLVawOtLyxaXTyntJP3McSwnyT6n6SLMrb6TEB/crFMiKPVTFFsjR2b345DYTLxqC/sZ1zFEKZZtmMR/82zgrN4p2SGi6HRE+btO8eCIwUDqf06NG0pBLerZ8DLJRBET3NFUOdp99ZwPvQ2LRcTtfXGoooiO8b6o6rGwJni7FdpRYkGxL/IFKSXLc1mqpZU70GGVCqWmru9bwsWDVtdvDMKFoACnOMEbfkIon8Sv6V6NHwG2jimKADgdXuq5Gg2p7G1kblX0g=="
 }
