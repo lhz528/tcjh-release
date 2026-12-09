@@ -1,18 +1,18 @@
 {
-    "version":  "5.17.21",
+    "version":  "5.18.00",
     "date":  "2026-12-09",
-    "note":  "图库插入/图框套用时属性文字跟着块一起缩放，不再留在原位；自动更新下载与安装过程显示进度条窗口",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.17.21/TCJH_update_5.17.21.zip",
-    "sha256":  "3695466AB1386DBF9143AD9F00607F00A49D958B5EA8B56591465451F1637D11",
+    "note":  "更新源加签名校验（被改过就拒绝）、手动检查同刻只跑一次、退出后替换补日志和加密、旧备份只留 2 份、私钥移出桌面、安装器逐文件补加密、时间回拨多一处注册表记录",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.00/TCJH_update_5.18.00.zip",
+    "sha256":  "28810AD8EDA9C54BD8652CCE16C9B677BA890DBBFB5D626FAFCCF21B60C1B21E",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "FE66E2BD59E5424992556B50FE0E56C4F0D8E385AF7FC66C243D05BC1CAECAAE",
-                      "size":  2617856
+                      "sha256":  "BDA2443D3099D4BB5D371B541887BC3029F16AB0699D27E0309D300688067366",
+                      "size":  2620928
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "F240DAE6AD7D3F24CDE7D59B76B393EADBEB0A68CBDAF29EDDBB9C5EE9FC6B04",
+                      "sha256":  "2EDD97C0D31AB230BB82E42E10B629A146B1A94FD7D03A908BAC5A539C0D6B6F",
                       "size":  69120
                   },
                   {
@@ -70,5 +70,6 @@
                       "sha256":  "7E5B6A9ABBFC381DE865D4E8FE4AC7167ADA114CE5E6BC6DF0DB8EA65B98E143",
                       "size":  1721
                   }
-              ]
+              ],
+    "sig":  "uIUWprJKThrzxGnAUAl2WZk+cuTOF4EkEU9/zq0PJ8o08AenH8yF9jEj9q5U4K/Ehd+9/4DUGlA+M8SU4nbrxG1msQJKEogxdaas8t8dEP8d5F4lfnUJN9qT06qPvxe0VG1l4DPbhYRvSraGdA106AEP1ZEgPCno7pE3fuUyQE6RZJOHLpx5Eo2bEYnWlWoI/ezKUJJjJACpdB6h54cBpWGRBAiG9Z+mc6l+q/pxscB99wciGdya5u/lOsMdNc/irD7nStSFGSmgFxi33eX8J/XO9y5AkOInZXim64rIUuSTBTN4qK2bD6ge07pBGBZNKlvqTf5JrOT4CYjRcDG4Rg=="
 }
