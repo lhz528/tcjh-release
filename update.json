@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.16",
+    "version":  "5.18.17",
     "date":  "2026-12-10",
-    "note":  "面板 12 个大类按钮左右各留 5 像素，不再贴着面板边缘（120 宽里按钮 110）",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.16/TCJH_update_5.18.16.zip",
-    "sha256":  "BE0855792C567E5BBF2789759E1E983A427303D1B4B3906C15B22BF4F0329C4C",
+    "note":  "面板位置切换修好：选「上方」立即变横排条；上方模式不再重复显示标题；标题居中",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.17/TCJH_update_5.18.17.zip",
+    "sha256":  "06BD43B7BEBCED62C3418BC35AB6DBE2564E9D384876275BEE1DDB1EA68F1B21",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "53D1507DF6FD783E81849CEB993A668C5BCDDD5496A2DD47D4466970F7F279FB",
+                      "sha256":  "A2FC97212B9C6511C400AF83CD3F2450AB6EB72C0A667C187C1A77B4D4751C5C",
                       "size":  2625536
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "1773CDEB73CEAE204FE8AA609F4C665E671EC39322C7C8AAC1BBB7813AA602C4",
-                      "size":  81920
+                      "sha256":  "72F533661964B67CCD8872962D8FDFAED1148FD7CF404B88689161876CE626B0",
+                      "size":  82432
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "IwvpRhVn2+DEqUYHS8QhJRjmCnawo/FQjszQiB3ZEl0G6ydw3vjGFvrFeAG/m41VSAOidVTBPIgpr6Mh8rLdNRrCwf169Lt3xuR9a4Ip0yKqlZVgPUyaGM4W1QylSsIl2cX/hyOtG0TaCgxuwoZYw1ZWUJEmA3tzqD914VocpnWbW6MmqdxOP31ZSnttsYWqOjJ6aWliRj0TQxgcK5I2y8IsiPxzthU4ILOXWdvmBM3bDkR9jmOs4ZxXzDv2+BpdWoGJxC+JX21pNNoMNALpRuBgN0e/zek0s0DdapdJGiw3vlkDy2hVP2/Zd48Fklng7m1p0sQ7TBqv3kbPH0epHA=="
+    "sig":  "lKcu95alJAD2zTTpvNv5e7NWF6KHPtkfZCyzr1ROFcUFgbHyxOEzxPOX5xA0jZ/QLSNEYvxT4trJtXWYpRkykwR+9ib4jXV4sgjgyMX3eEDn/GEtXofK8WwP2cmMz+Rilouc2WiCARGFA8q80P5KWLNYfOkATq44X6cGA/Hr/pM62afHuAq4yXUzkd/cksuCTIWM+HsTGWcMpcSO0XvAUk/r16pdem4Iu/cZ1ZLllO9lHTseFXGbJpdFyXH9j5jM219pRx8MHVAalV6EepoHE/6VgwHRe1MuZYFNY80dSOMhUD6VcNerJrwoPAyQtsQY7mi5YQ+BN61Tfpk6pKpbIQ=="
 }
