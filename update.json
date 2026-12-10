@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.12",
+    "version":  "5.18.13",
     "date":  "2026-12-10",
-    "note":  "面板改为一开始就按满高建（不再经过调色板），修掉面板只显示一半；停靠条显示 TCJH工具箱 标题；面板外框 126；命令行不再输出 ZRX 调试提示",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.12/TCJH_update_5.18.12.zip",
-    "sha256":  "CD2441DC00047C9FF22A0325C17458F73A262CD7672311FD73904479F4524668",
+    "note":  "面板改为 ZRX 停靠条后的收尾版：修好面板关掉后 TCJH 调不回来、面板只显示一半、停靠条标题不显示、命令行多余提示；固定数值(DFV)改成按每个标注自己显示的精度固定",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.13/TCJH_update_5.18.13.zip",
+    "sha256":  "73C8F33A72AAC9CDAD90F8DC7B341F9A9EC0BDF718C0C8D8F3F21CD579B91175",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "125743E4F32F02E73A88DC4AF6D86A614B50AB4ADFD9577136C665252222B574",
-                      "size":  2623488
+                      "sha256":  "F6FF38D63016B9483300463AE3EE931E544CFE8F25D666E3837C9D56F6F97CE8",
+                      "size":  2625536
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "9805CFFCF06D566E94A9564C7B88D206BC5001B7CA0FC75F3B4E7AE7A9868C34",
-                      "size":  80384
+                      "sha256":  "D6C8EC64C36A3CC4A1A4AF9AE061FA6C2E0D625074630CEE170BF1C0AACB6529",
+                      "size":  80896
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -67,13 +67,13 @@
                   },
                   {
                       "path":  "TCJH.Dock.zrx",
-                      "sha256":  "6E21C4799F39B1789A773464DF510D1D82B50F7B2F4D4C4DED4733E042E2744C",
-                      "size":  111104
+                      "sha256":  "952FFBBE8B167AE27F366C199E40293E196E22EF18730B8CF56349FB8A008848",
+                      "size":  112128
                   },
                   {
                       "path":  "TCJH.Dock26.zrx",
-                      "sha256":  "B08419EF83D5ADF8F849F9D8E9730190306EC10B2158D5C707CDEFABD0EEA385",
-                      "size":  111104
+                      "sha256":  "EBD90A392B2B61A21409BD8E14612F82A4B584F365D367BAB50205072872A6AC",
+                      "size":  112128
                   },
                   {
                       "path":  "Lib/说明.txt",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "AXG4z6fjmsQzwplDu3Ls/H06fwdVRYOlKRbHLjayQHSTZpLtrZnp9sCDEdrEZ+UNRBC/4sToATxgsY4G/Evnn0KFmxwhWVgY/Q9jo86I+zKzQl7sahGAPI56tlmWo1/LmxhTpBcJ447oEFYsUErhObjJpwbh5K7Gl4moPhJ4d1ry1X8jlRpGZgSQ16zI5AAQGBgnAM4OEp29OD1D1pIpYZk3YuhgIPUDrhQQKjX5zlMISgkIarCx+2tf2t1ruNAuxw+hpW+IJ5cNY32oOBHzePidSql9ScGYTdsCnLO3C/4kw5ICMCuVhMOxiwj6CDBb0lDSOM5IhwA9ndulstpa8w=="
+    "sig":  "q1D4tTATPT6xzEHiInp/WRw/jqZmhKL25HGlfvm4hFNhQ6duX5udvPhRxdUHctfDmUEFJJzjP1qhH8T74Lj04L2alsV9SLKMfkD2LIR5nIDsrxNTgLFJYQhseoyxiHF5JxOOHVxmHN0srYTuV3JucHdcdJvtVjdMu4E8Xz6f4yNqn5qle2CJ+zbkjUVf+lg3ap+C0HpY1cOT7eynDRHXpvJls5GsDwiaSOq9C2EpPR7z+du6OZ5Hm92Sc3Ll/p12Se3zFpJ0W/Cf8YkMEQUYruVWkTdR8x5zCGXmGK8XmTWoZvxUEK2a3bUXp0YG4/GX/+ZJ7OwZWDFqLYnArpY6ag=="
 }
