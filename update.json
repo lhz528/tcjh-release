@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.23",
-    "date":  "2026-12-10",
-    "note":  "上方停靠条 + BBI 属性跟随 + BBAH 属性归位 + Z0 对齐点修正",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.23/TCJH_update_5.18.23.zip",
-    "sha256":  "565CAD65F4A86454062244C96E6C5B33DD818CB21CBBFFAC1D9B886A95667741",
+    "version":  "5.19.00",
+    "date":  "2026-12-11",
+    "note":  "修复13处代码隐患：图库插入Esc还原与临时文件、面板投递CMDECHO、DimToolbox与ZDMTOOL错误处理、BHT/DFT覆盖前备份、Xlsx临时名与备份、BGZH保留斜线、TA14UNMARK删除范围、TG5撤销组、WJY炸开碎片清理等",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.00/TCJH_update_5.19.00.zip",
+    "sha256":  "90984321E7433665D3EAF889E84A35178B502D846FC56FE25E1A483A941F9FB2",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "BDC7121580011190BDE86E94488592BC81AD1321614D3F8CCAB77F2555B7C979",
-                      "size":  2633728
+                      "sha256":  "E9DDD21D96EB0A93579F64FD42B45A09333F31E3BE1C0A700FA4862A25747CDA",
+                      "size":  2643968
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "E52E25C86C0745D201F66A93E3B7E19F8B46AAAD9DA5E52124EA309235F90204",
-                      "size":  85504
+                      "sha256":  "E3343A2F93708DDD71CAA2180297762A13D9F6CE3A59755764769D6EF487B1B7",
+                      "size":  86016
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "pEZwuoaaRb6bbZvTq+cOZwf2jP0mhxW9sQDVcx8URGeWseqtsvFx7mprlZEgMlTUC8tCaCXzOlXLi1jT5GO+UpgVrQ/9moqwael+V6vs4vExaggOcG3e/tJAWT/lRvy92lIZXsz4k4m1UBZbCAWGh39BuH9qElX3n5Pa9yqrHkLrBjqrrXeOkc4/GLunMyPYj6JELUKI+dVtqNDL+eHpkvDX0sMmxY8GrimLIXgWdoQLr24FC+9mXpFLv6hKv/TLkluISwdPsxrCHUapzblKcK0sU0/c+8QusFtrwQGNmYHDNRRIRqK8F2j4MIBjhEaiFd+S6msqSWKfq6bF4mhTdQ=="
+    "sig":  "lAnY99C8ftJS4RUew2Z6cLSwBuF/Z/uMYvzGve1xkUlBe61CtaqkKI+Gg17qeWDGPcXKONvUnMnQ674KCHAgUePyy+xrKiKj1CPWbFEr3aKVRaOpR97dceEt1TaaEmhn0KFbtZjgmTCK04alUBpBqO4cmyP48jX9tmxoyGGQo4/A+3BRwJ9Upk8o0T8gTnDKXeGTurP80Dxn2ouOLwpAFn48D2EI1mOZ5P/k+/L6IDBzy3l7zic8uMr9yeDKVvHN+vBV2gzQlz45gF9FO4vqhriHTSCjBJAKKYiqxz3HJGxz5/4PhfRhNeqHBv8uwHzzE592sPa7wk7tQMmjBnRPvw=="
 }
