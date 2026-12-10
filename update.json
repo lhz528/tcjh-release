@@ -1,18 +1,18 @@
 {
-    "version":  "5.18.14",
+    "version":  "5.18.15",
     "date":  "2026-12-10",
-    "note":  "面板自绘标题（颜色跟随面板、去掉固定/关闭两个按钮）；2026 因 ZRX 注册表自动加载而稳定显示；位置选「上方」时回到旧横排条",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.14/TCJH_update_5.18.14.zip",
-    "sha256":  "B45D0764BE54DA0512F0291EEF9F6256BEBFA39D1D5C94F64F4B357A1DA645F9",
+    "note":  "批量出图并入 v1.3.15（新的选择出图方式界面：导出 PDF / 直接打印纸质 / 图片导出）",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.15/TCJH_update_5.18.15.zip",
+    "sha256":  "B904DD7A5CC5EAD433A20257402335CE563C9791CEB9D75C4AC177E8B19128BD",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "37C586E697FF1BA5CAB008991A897207D399CF5DCA8F1B67615CC340006945D4",
+                      "sha256":  "5D96B5E1617EDF74AF0D93D33233A9A865B8100218117F751A94AA650D4862A9",
                       "size":  2625536
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "97A7448115776086E211D24067EA0E5C4878153641735B6E70FCEE66543FB3C3",
+                      "sha256":  "E87AA7AF2F20BFE081FB7F70744D984C8D64FC22FCC5AC8CDCC617F69270B871",
                       "size":  81920
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "FDE8EEC8EC24696EF3D48A149758A1D4ABB31BE7C5BAC881501F6BD5650CB602",
-                      "size":  1234944
+                      "sha256":  "EBA34353B70DD56556FF6F31635D6827C1DDD784CE6C605A6EF591445425E0F4",
+                      "size":  1236480
                   },
                   {
                       "path":  "Plugins/Z263Tool.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "CVbVphawS/IfcNTdWtyjJXsvjjFq1qqs3rOjXhr4sR+RvngpFoNejsDDjx6y/e5lfS5qJhdsX1a2AbgSaOggv991vr2gqZYXu80mEismCXLOnwzvAxPVaKIjT7zZuxY+gbo2uJRUA+qzkUj1Z0WVKA0NeD8nLzwJtSs6RGg+eNIQ+S18LuPeIAk+4yxf1IUUBUWu41CP/glm/3AvAS5+bgZ4H5HfLmtcAUJnh+xppATSjho/XcKlnVlS02CVqnBqr6F07G2dgjx12LI2FMBHYLxoBKDsfpLwPLPZYCc4gsOXUVbaaE3AeoEdio/idtpHlkW5qt9pNehQiNAJA6LZJQ=="
+    "sig":  "qS4opghiHfcinjrTlon4BvBORD9VHtHGEuP0I4JDH2aaNSM/mF4O3y4EdsBox1zJ1vS+glg2d0y+KKGWdoK2f4WXMVyn7bFFj1bWA8e3rkh6AOD2EvMOIBbE89a3l499ftNJvimyi8gZrZXEXMhk/8uNBy9l1q8eu/1C/L5jlEtXvYbBUBKV2OcCAnbEULc89UDu48h5Hop00fb6cZzhckgqyR554uyPzC3uJLE0wx8W90CWQwCEkm3v93WkBi0JZYbUjVKgNEz/UaMpwwitvI1fMgkgQRXvP2rwH701aTJBcWIYPAsdv8dWfnZ/XEZSCpjIFXt2zeztkiFJN+u9RA=="
 }
