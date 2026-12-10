@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.18",
+    "version":  "5.18.19",
     "date":  "2026-12-10",
-    "note":  "命令行降噪：停靠条改由 ZRX 开机自建、引导只投递一次、去掉返回值 1；面板标题放大铺满，返回键与菜单同款",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.18/TCJH_update_5.18.18.zip",
-    "sha256":  "0AD2BF2C0B71CE71E3C1E71A78D40462E9D7A4DD867B787D1CD47309FECEAE20",
+    "note":  "面板改为 ZRX 停靠条；关闭后 TCJH 立即恢复、新建图形自动弹出、保持上次位置；符号与图库插入改为两点定位（拖动期间只显示一个预览，图库插入也支持实时旋转）",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.19/TCJH_update_5.18.19.zip",
+    "sha256":  "F632677056A1C26B0835A9AF1E11F2DD60389FC64231216B845A4306285E2F44",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "2A10C25D6B068F9F3560F691F9B1F023AEB6F68546CEC961CFBBAA54D816F72C",
-                      "size":  2625536
+                      "sha256":  "0E1A191224C51DD0B8237FCD0786B0103EAAB30325352F7AA0F59EA4E11B7BCA",
+                      "size":  2626048
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "BEB715053A416B803954FC08A851E9EEAA564DA3E389E28120BCD9ED4CB41F36",
-                      "size":  82944
+                      "sha256":  "08C05C385EAB8A54A3C374D58F56D44CD55D13AC94148C4FEF4B124A443E6D6A",
+                      "size":  83968
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "PP0Or3jpsR1n1ViRAEsT6JiGDB5gMA0Od/P7HkpjKaRVj3OVa+gq5FmRdkdVXczz6IH8zoz+1V07FUWx7Jn089GhlF5ob+P5WeojWvEbWYwWYOFeqkj4IF40rSCLDeOAuY6OfId+9CJaQCVQnmd4UU2WgMF4A87Gouh0MbDxKgd7cKmYvncBlxNI0+ZIRTSD4LayvuOdJE10KSRSWB3/gdddE0wAIbwVCCZGj1ke8PE/RQT3AiMnmguysDqD4iHhNYhRIhl/qQji7j2xuFaVjmv08edTbkEeMisjLV9BuKrBV+OFVGrRRXv+jGXiP6plwp4LJnoL78P9RC0e76oJCw=="
+    "sig":  "qTqC0N5/EbX+NZ4ImIyGvHXj/PAiDK/PmGor3XhiQ7b5QbGT35ZLtV8hC7+wjNXjH+ts3DD5bTjwDUdvFjwj+0RNHB2xQZfUXp3gx3PK1jAg+yr+fchd9dFGZw6KMXezgodLzMjdqwzJvnUqSr8P4011qkmYK/Y5eX3q8u4vFqZ00twn/4qb/xUQJ9CZH7WUPuK2m2MLPsajiQohEWpT2yi4Nm2GUepvLLKlNddrnC2MXfHtcuGuCj+j354kqi+jgyPW4GPFQ5pU99rpbeF9i/5Y4IsIKxwxNotMP2/sNL0iAQJsZYTfH9FrjRYzE1Ci1MgX9vjrrJniemp95V0JXA=="
 }
