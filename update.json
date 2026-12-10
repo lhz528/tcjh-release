@@ -1,19 +1,19 @@
 {
-    "version":  "5.18.20",
+    "version":  "5.18.23",
     "date":  "2026-12-10",
-    "note":  "面板标题不再被固定/关闭两个按钮压住：停靠条内部整棵子树里持续隐藏这两个按钮（10001/10002），2024 与 2026 实测均无遮挡",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.20/TCJH_update_5.18.20.zip",
-    "sha256":  "331EB6E9FCFB9DBEB703EB78836CF4978EDE10334578850737BF55CC74412C77",
+    "note":  "上方停靠条 + BBI 属性跟随 + BBAH 属性归位 + Z0 对齐点修正",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.18.23/TCJH_update_5.18.23.zip",
+    "sha256":  "565CAD65F4A86454062244C96E6C5B33DD818CB21CBBFFAC1D9B886A95667741",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "3EA1BC77302F506A7D097A42EACEDEE6F82AB2A0788F5A9CBDD8CE327F396C92",
-                      "size":  2626048
+                      "sha256":  "BDC7121580011190BDE86E94488592BC81AD1321614D3F8CCAB77F2555B7C979",
+                      "size":  2633728
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "5751C453AA974E48092B23E1651017E0828B4F27C827FE99B4C786079A31E644",
-                      "size":  83968
+                      "sha256":  "E52E25C86C0745D201F66A93E3B7E19F8B46AAAD9DA5E52124EA309235F90204",
+                      "size":  85504
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -67,12 +67,12 @@
                   },
                   {
                       "path":  "TCJH.Dock.zrx",
-                      "sha256":  "098C04573BBC25DB43D58975B154E9D930F4C6925605FD2D8445BBC7C1328B75",
+                      "sha256":  "81B3542E233B02EFE1C67E1630A3E7CF6ADBD461681A4FCED7F347520A207A48",
                       "size":  119296
                   },
                   {
                       "path":  "TCJH.Dock26.zrx",
-                      "sha256":  "872F35C1F96545EF9F8A36D47D93754592CC4CF2F355E4B47567AFC0C207F287",
+                      "sha256":  "FF261472B0473D325AA6045080F2C492D1540EA77C8FBE02574367597F17C915",
                       "size":  119296
                   },
                   {
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "QzzYjYteWCzdZlq8BcXmKCRZ8KJNMLU5+LKHMJkSiKBydU7JQQu6LlTbavNJD4pRSCUkK2YcYPxvzdZgnoCB3DPHdmNb+Hl5rW3CdcLlczpCtZ4L0qyxb+PXbD3472HhzAk3fmaM1czy8L6BbNnHW75d0gi+QM1swqHOz4QzBMz7HinjWMOaMgOFBsj3uw/z4ybpcc41QEXukMssu+RbaajwUpTiu9YYF+IfRe/YasY+HMU/Sgt98h1/iLrm6laZ2T0yWIDaRdFQZOkKOoSbd8O/A6qE2U1eBKqc1to3eZgPDzQy0J11NAA7Xpcblcn5coY7NCzi1elg3702XIkf2Q=="
+    "sig":  "pEZwuoaaRb6bbZvTq+cOZwf2jP0mhxW9sQDVcx8URGeWseqtsvFx7mprlZEgMlTUC8tCaCXzOlXLi1jT5GO+UpgVrQ/9moqwael+V6vs4vExaggOcG3e/tJAWT/lRvy92lIZXsz4k4m1UBZbCAWGh39BuH9qElX3n5Pa9yqrHkLrBjqrrXeOkc4/GLunMyPYj6JELUKI+dVtqNDL+eHpkvDX0sMmxY8GrimLIXgWdoQLr24FC+9mXpFLv6hKv/TLkluISwdPsxrCHUapzblKcK0sU0/c+8QusFtrwQGNmYHDNRRIRqK8F2j4MIBjhEaiFd+S6msqSWKfq6bF4mhTdQ=="
 }
