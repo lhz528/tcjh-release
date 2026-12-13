@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.02",
+    "version":  "5.19.03",
     "date":  "2026-12-13",
-    "note":  "T175 shortcut sync from command list; T194 command list button",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.02/TCJH_update_5.19.02.zip",
-    "sha256":  "3A919E0F1AFBF49D83086E439CD8D3073616444E0C0D2C23C47F88C101061C5D",
+    "note":  "T194 command list button; T175 shortcut sync from list column G",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.03/TCJH_update_5.19.03.zip",
+    "sha256":  "2AB33D298AF96EAA22720988B03754D6C46E72D806D41B8B84036D6D210708F7",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "D926CC73E8DEEDC28695D75254577C984DE4F39F5C282A0186515DBDBB083546",
+                      "sha256":  "CCA2A10FF11A035A36584AA72B79816F1273E916628CF2A64482064AB56D1E72",
                       "size":  2694144
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "45F12762318509884683B5B942E650F259ECE7FC3D3FAF054D62E7D22AC1C4BA",
+                      "sha256":  "6F83444D8317B28E356A78EB5FF6F64352666ECBE04FEF06F1D98FFEE2AE3941",
                       "size":  86528
                   },
                   {
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "j58aplRafEtGEZidDxnac1nGBqwphUK19QzTpCuzchRifPwNbGC8Acj7TogwwH76i7egqxi4w1g4OviCUEPc3lnXP57FGeZMJ7l/lYyia7gOcICwYl60ZIfV+skkc95mlW9iuLy30UG8fzaUzz0hXFVeV1hyeLIUvuucJhkqDybtUactURKFZgWj8nWw6rNIVIrMSz+6N560y+XYEPNo3PCCfgTn5E/nfjD5H70dTvIybBBN1tFkJNQ4gmk6JteYgTEYCIWeLzFGnHnNB6frEO9/lnQIJtlavkbjerE7N6sOHW2fHIIUO35mr6XM1Mtor1is22LmycSCJG3ZAJTIsg=="
+    "sig":  "AWxhPPYxI7/tCHGA8seUyjM2i9LMwf9VWgoS20GyNa5H6HnEyN8cNvuA99I07t6mdQyLe4JARUbrd1BahKNdggewuSSV9FCqDC+yFmTQneDQdh1xwtmIER8znHctmRmr5qmvZU2Nq0pWCui/u6KpmaIghzcHEt1PZn5hkuxybkv3UbLrOF77BZxdFOLlbrciAajrp2xx9ExQSEx/hdn3PMT51wS/C4ehJmRANAMD5VSpRLuVSzbp9qXDCFm3R0srq1KSeWSZ/Nr5iON4dRvv1KPqdiRYp/5bY9pD6OL7ZgG7n1rl992ECQv6z9c4i4FZUYW2qrgN/TsbkyFk+HTksw=="
 }
