@@ -1,18 +1,18 @@
 {
     "version":  "5.19.02",
     "date":  "2026-12-13",
-    "note":  "5.19.02：DDAA 标注避让修复「单选一条标注改不回默认位置」——没有 128 手动定位标记却停在尺寸线另一侧的文字，按默认侧镜像写回（实测 7A 由 83451.6,17631.7 → 83429.0,17631.7，与中望新建同参标注的默认值一致）；44 条标注模板回归逐行 0 差异；顺带把 DDAA 里无条件写开发路径日志改成需 TCJH_DDAA_DEBUG 才写",
+    "note":  "T175 shortcut sync from command list; T194 command list button",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.02/TCJH_update_5.19.02.zip",
-    "sha256":  "8FCF8B12D1178D099DE19617C418FC521E496F2415E76F5EDB320CF1D0299B41",
+    "sha256":  "3A919E0F1AFBF49D83086E439CD8D3073616444E0C0D2C23C47F88C101061C5D",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "C6049FE71D29E411E98B0C56DA90DB3E0836EDAA4BEFA37EDFE0DC331FF1D13F",
-                      "size":  2669056
+                      "sha256":  "D926CC73E8DEEDC28695D75254577C984DE4F39F5C282A0186515DBDBB083546",
+                      "size":  2694144
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "EEDDC56B3332D5654796032214F684C631E2C87CB0209BD41F0A41739BD99743",
+                      "sha256":  "45F12762318509884683B5B942E650F259ECE7FC3D3FAF054D62E7D22AC1C4BA",
                       "size":  86528
                   },
                   {
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "j7x26sHgH5q1hfNKLGmHriFWyfiXttBVCcPO9Cp35KeKCAcmeoy4tceraOu4lUuToOgJ3TPqOYuu3lA+8+hpiWLqoh7AB2moT9i+GHuwniWQ3agJNpJIB8Dz6DoTCg908GCdXLkzHlpZaYZSPVtM1z6cpASw0vye/WjmHtOrOxfyPHGcp9cpeCNXQ/WO+2vO1pmL9xPWZ3Tt13A/reNdCzom+c6FngrYBBXsv3r8XqUkkw7i3PVwfPaL57jp3ZGFspEanaT+uhf43Z6vj2NsjnhjSNlghWXiySZr+el8MJCaeIhwWvXHGwfzf6GtfGw0GNozybp9f0g/Qsh8es0nAQ=="
+    "sig":  "j58aplRafEtGEZidDxnac1nGBqwphUK19QzTpCuzchRifPwNbGC8Acj7TogwwH76i7egqxi4w1g4OviCUEPc3lnXP57FGeZMJ7l/lYyia7gOcICwYl60ZIfV+skkc95mlW9iuLy30UG8fzaUzz0hXFVeV1hyeLIUvuucJhkqDybtUactURKFZgWj8nWw6rNIVIrMSz+6N560y+XYEPNo3PCCfgTn5E/nfjD5H70dTvIybBBN1tFkJNQ4gmk6JteYgTEYCIWeLzFGnHnNB6frEO9/lnQIJtlavkbjerE7N6sOHW2fHIIUO35mr6XM1Mtor1is22LmycSCJG3ZAJTIsg=="
 }
