@@ -1,19 +1,19 @@
 {
-    "version":  "5.19.00",
-    "date":  "2026-12-11",
-    "note":  "修复13处代码隐患：图库插入Esc还原与临时文件、面板投递CMDECHO、DimToolbox与ZDMTOOL错误处理、BHT/DFT覆盖前备份、Xlsx临时名与备份、BGZH保留斜线、TA14UNMARK删除范围、TG5撤销组、WJY炸开碎片清理等",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.00/TCJH_update_5.19.00.zip",
-    "sha256":  "90984321E7433665D3EAF889E84A35178B502D846FC56FE25E1A483A941F9FB2",
+    "version":  "5.19.01",
+    "date":  "2026-12-13",
+    "note":  "",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.01/TCJH_update_5.19.01.zip",
+    "sha256":  "3DFBEB03D7B22CDA1C8198189920F188F3029601FAC33709C937AE8C0EDCB6F3",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "E9DDD21D96EB0A93579F64FD42B45A09333F31E3BE1C0A700FA4862A25747CDA",
-                      "size":  2643968
+                      "sha256":  "9E700DBC771DD34DFF39F5972AC39266DFA589D89AFEDEB9DDEC52FDBE620544",
+                      "size":  2668032
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "E3343A2F93708DDD71CAA2180297762A13D9F6CE3A59755764769D6EF487B1B7",
-                      "size":  86016
+                      "sha256":  "B1FB536BEAEA0E29FC3D465E27D93A31394CF7ABBE3CCDEEA648EFB2F707EB98",
+                      "size":  86528
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "lAnY99C8ftJS4RUew2Z6cLSwBuF/Z/uMYvzGve1xkUlBe61CtaqkKI+Gg17qeWDGPcXKONvUnMnQ674KCHAgUePyy+xrKiKj1CPWbFEr3aKVRaOpR97dceEt1TaaEmhn0KFbtZjgmTCK04alUBpBqO4cmyP48jX9tmxoyGGQo4/A+3BRwJ9Upk8o0T8gTnDKXeGTurP80Dxn2ouOLwpAFn48D2EI1mOZ5P/k+/L6IDBzy3l7zic8uMr9yeDKVvHN+vBV2gzQlz45gF9FO4vqhriHTSCjBJAKKYiqxz3HJGxz5/4PhfRhNeqHBv8uwHzzE592sPa7wk7tQMmjBnRPvw=="
+    "sig":  "oljtIKqClrMNTy1mnGr6Klcs8LrEg+VNJfQp2YxT2z14O+AvDiryl2aCPvLKFVLqu7gNDYF/Vd0nThc5jiaDTEqo7zznD8vyXQpXa3j8jmtQiP/0xSznPGMBAOgfBsXszBJI1jJHRZpuTuwOFB2zIXDFwbtXSN+AshUb8snvwlL/J8N7Q5E0wbOyBSEIIj3ZJGuISedJAdqUjvHSOcy9++oCIKmlmnyvN6/nepYtD4QloMe2cm/ZdDTD4s4iaYJU+WjgUH1PmHeuxdaMio5uW1bAcgk8k/NyRJ9Q3Ql9+gbeFYV956rF64WiJMxK3PiNuCv4PK3E3dQg57usH9L3EA=="
 }
