@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.06",
+    "version":  "5.19.07",
     "date":  "2026-12-14",
-    "note":  "TG5Q: custom start number for continue numbering; command list xlsx is never overwritten once user edits column G",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.06/TCJH_update_5.19.06.zip",
-    "sha256":  "814B6B7254EC2C6C35245FE8CD07017B349C323A5A1AF6AC6666A9F663C150F3",
+    "note":  "TCJH 5.19.07",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.07/TCJH_update_5.19.07.zip",
+    "sha256":  "3F363D81BE7B52AB704EB1AD91A37582EAB0684FF6B7609EC323CEFD61C9E748",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "1F8594666C1ABC870F8A055A8CD399DC0BD0ECEF0543508671DBC74819F18B8B",
-                      "size":  2704384
+                      "sha256":  "D4181FB24FE1D0DB8D1C78F87D9F4B1FDAFE57313CC826E05BC58F28B099A348",
+                      "size":  2714624
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "880D360113AC520C43A2A9D994A334FA8532B5034CC1B6E20E8B079C3B9508A5",
+                      "sha256":  "D6C65397AAD82EA2B9F7CE3E0EFBA99164B209AC5A16DD71465710754329723D",
                       "size":  86528
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "EBA34353B70DD56556FF6F31635D6827C1DDD784CE6C605A6EF591445425E0F4",
-                      "size":  1236480
+                      "sha256":  "F3C397CF8C5799074722E8658D3719FE99B351C14B259E3FCB3BDFC6B075AF81",
+                      "size":  1325568
                   },
                   {
                       "path":  "Plugins/Z263Tool.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "EI0L5SIG1S3QPamTLtdvfH0RBR9mx/RG6pf9Nf77BtQxWnPgAfCXhxgNStWnMcY9WlhSOznip6ISXiy9BG3T7nwTrMQHvJC6plliqj5+4DMwLPUnxuOYL0KYsmOzaK2v2+nCQTuf6QhxJklL/cD1WOT6OEmq3JJqvpvf1FC3+liMWbiEYCwSMlHVENtjP2sR6duhV+6qWnUSAf2sQO1mkHahmMGhW2+rT6MXlAWX+adG2XIa3us2mS6XW7goaFW171OHiX7jSc84u0w+y4bPDqnz7pQW3PsHjQ94vWIlESu1zly1nYWzEoTgMfKzh4fjgQ7vpzYVoZ/Jwx4uaejuxA=="
+    "sig":  "gMPTapgZJNGvDZQizwhXuzFEbEmXvnHUzL4jBBs5GfYrC+oQ1TQiGTx8aQOzRTXDZk0Yx06Lrq8+PdH9UCFF2vGGsIFYWFkgz2K9v4o5BnvBBI2fTwPxwGHta+TCN+q7PD06pVjLt3ncy0+ZFmGKlnZapl4WIAVgN+oMH97RqrXkBCivnBMwF5Q0BdMjJPppoSaM1r/qfuyK89APuej4JZTC/czvC2hmLKVe7jpQ2N8G/oXh/tek8HuzJNbYkqX/2S1mL4bSCpxCMDbZAoeXJ7tsdhlP+jM3M87qjzuf8j8MRzidkw+Tf1X6X1BwkuZZqGyLYyRSL/g5iLfGVrKSWg=="
 }
