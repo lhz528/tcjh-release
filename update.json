@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.04",
+    "version":  "5.19.05",
     "date":  "2026-12-14",
-    "note":  "TG5 continue numbering + marks; sort order Z/N/manual",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.04/TCJH_update_5.19.04.zip",
-    "sha256":  "456A48714D3D0D97DCE7BD496980BACE56B5027DD62B8161B8D2BBCC624C0BBC",
+    "note":  "outer contour statistic: batch continue numbering, Z/N sort, table invisible marks",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.05/TCJH_update_5.19.05.zip",
+    "sha256":  "51894D2F141E57D5138FD01D31D61558E4DE2E3DDCE5B5EAF7EA34479252C7FE",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "9629DE1254A3FA2806A714878A8CB8236B6965E345438745EC05B1CC2E28E20F",
-                      "size":  2702848
+                      "sha256":  "F3DAFC78DC586A11ADBAB757E7E6DEF7693EFC6DE29FA05A80EC003E407D6810",
+                      "size":  2703360
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "79A8F5E8B57D1A2226D8FA49189791F01806DF5B4C7FB8BD2D897698BC5E8716",
+                      "sha256":  "98BACE6FC3EA038E57D608EBCD11CB3EBB3AF1743BE77614A81DBA9B1BFECCAE",
                       "size":  86528
                   },
                   {
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "nsC41x4A3Yy6M02YpA8sF6wo+idlAxZV8Y6yPDZMJOKJf9uRaMfulE6I+j/0JErtQbuvkkt6SMH11X5uUqm553oGwHz8iQjD/alPVT2A2dUUDFNwo9QgtWH+2Z6+bA5BZHUeyChvQtRq4N1xKGQv9011edpE+8lCs7vWyCwN8f1YA6P3V027S1Z0MY7Rt+utMErgzIl5SWFZU4NWM+yuqPHuJc6EwAn5xr6waKFeIXs8MMhxE/BXRUPjIeKIEHVag6wPQoEOE7MDKJlv2yaHwNXFXWbu6mRvmQoIiOS6sOLibSbsHyIGuVjUtbfaNB5TpFP+eHcG1l0GMCUwJ3Yh6w=="
+    "sig":  "sD19ZoVzyE6t1EnV4nm3TZchiO84SacQJBfLto/jpH6dKpCrBQMaWKCq9tJstYyjB+XmbjZX6lEZ8cHtVPTcuZPW9ldHPdN5TmRE8158n5D3HNiEAomFrmZYhDRrkPc01q51rN3oz+gF8iwtUEVlju/8IBW70AA59DrZAUm/sLbsKfA/OMhzbarYVt/No6eA1Zb33jQkn6+rNxF1tOHkBfMc3RfdQ2MdzaZNAQGaE4je8ck4S0i6dANMfulYQskZA/3a7Kt+ZWFL0VZu/7f0iPMiB/rVnQo2TOa4XY4U5ZXenkqdbLRtmwAanIFGUTrPCNkj556zedgMZAjJhQdF8w=="
 }
