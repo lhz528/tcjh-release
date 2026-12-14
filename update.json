@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.05",
+    "version":  "5.19.06",
     "date":  "2026-12-14",
-    "note":  "outer contour statistic: batch continue numbering, Z/N sort, table invisible marks",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.05/TCJH_update_5.19.05.zip",
-    "sha256":  "51894D2F141E57D5138FD01D31D61558E4DE2E3DDCE5B5EAF7EA34479252C7FE",
+    "note":  "TG5Q: custom start number for continue numbering; command list xlsx is never overwritten once user edits column G",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.06/TCJH_update_5.19.06.zip",
+    "sha256":  "814B6B7254EC2C6C35245FE8CD07017B349C323A5A1AF6AC6666A9F663C150F3",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "F3DAFC78DC586A11ADBAB757E7E6DEF7693EFC6DE29FA05A80EC003E407D6810",
-                      "size":  2703360
+                      "sha256":  "1F8594666C1ABC870F8A055A8CD399DC0BD0ECEF0543508671DBC74819F18B8B",
+                      "size":  2704384
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "98BACE6FC3EA038E57D608EBCD11CB3EBB3AF1743BE77614A81DBA9B1BFECCAE",
+                      "sha256":  "880D360113AC520C43A2A9D994A334FA8532B5034CC1B6E20E8B079C3B9508A5",
                       "size":  86528
                   },
                   {
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "sD19ZoVzyE6t1EnV4nm3TZchiO84SacQJBfLto/jpH6dKpCrBQMaWKCq9tJstYyjB+XmbjZX6lEZ8cHtVPTcuZPW9ldHPdN5TmRE8158n5D3HNiEAomFrmZYhDRrkPc01q51rN3oz+gF8iwtUEVlju/8IBW70AA59DrZAUm/sLbsKfA/OMhzbarYVt/No6eA1Zb33jQkn6+rNxF1tOHkBfMc3RfdQ2MdzaZNAQGaE4je8ck4S0i6dANMfulYQskZA/3a7Kt+ZWFL0VZu/7f0iPMiB/rVnQo2TOa4XY4U5ZXenkqdbLRtmwAanIFGUTrPCNkj556zedgMZAjJhQdF8w=="
+    "sig":  "EI0L5SIG1S3QPamTLtdvfH0RBR9mx/RG6pf9Nf77BtQxWnPgAfCXhxgNStWnMcY9WlhSOznip6ISXiy9BG3T7nwTrMQHvJC6plliqj5+4DMwLPUnxuOYL0KYsmOzaK2v2+nCQTuf6QhxJklL/cD1WOT6OEmq3JJqvpvf1FC3+liMWbiEYCwSMlHVENtjP2sR6duhV+6qWnUSAf2sQO1mkHahmMGhW2+rT6MXlAWX+adG2XIa3us2mS6XW7goaFW171OHiX7jSc84u0w+y4bPDqnz7pQW3PsHjQ94vWIlESu1zly1nYWzEoTgMfKzh4fjgQ7vpzYVoZ/Jwx4uaejuxA=="
 }
