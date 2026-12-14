@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.03",
-    "date":  "2026-12-13",
-    "note":  "T194 command list button; T175 shortcut sync from list column G",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.03/TCJH_update_5.19.03.zip",
-    "sha256":  "2AB33D298AF96EAA22720988B03754D6C46E72D806D41B8B84036D6D210708F7",
+    "version":  "5.19.04",
+    "date":  "2026-12-14",
+    "note":  "TG5 continue numbering + marks; sort order Z/N/manual",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.04/TCJH_update_5.19.04.zip",
+    "sha256":  "456A48714D3D0D97DCE7BD496980BACE56B5027DD62B8161B8D2BBCC624C0BBC",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "CCA2A10FF11A035A36584AA72B79816F1273E916628CF2A64482064AB56D1E72",
-                      "size":  2694144
+                      "sha256":  "9629DE1254A3FA2806A714878A8CB8236B6965E345438745EC05B1CC2E28E20F",
+                      "size":  2702848
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "6F83444D8317B28E356A78EB5FF6F64352666ECBE04FEF06F1D98FFEE2AE3941",
+                      "sha256":  "79A8F5E8B57D1A2226D8FA49189791F01806DF5B4C7FB8BD2D897698BC5E8716",
                       "size":  86528
                   },
                   {
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "AWxhPPYxI7/tCHGA8seUyjM2i9LMwf9VWgoS20GyNa5H6HnEyN8cNvuA99I07t6mdQyLe4JARUbrd1BahKNdggewuSSV9FCqDC+yFmTQneDQdh1xwtmIER8znHctmRmr5qmvZU2Nq0pWCui/u6KpmaIghzcHEt1PZn5hkuxybkv3UbLrOF77BZxdFOLlbrciAajrp2xx9ExQSEx/hdn3PMT51wS/C4ehJmRANAMD5VSpRLuVSzbp9qXDCFm3R0srq1KSeWSZ/Nr5iON4dRvv1KPqdiRYp/5bY9pD6OL7ZgG7n1rl992ECQv6z9c4i4FZUYW2qrgN/TsbkyFk+HTksw=="
+    "sig":  "nsC41x4A3Yy6M02YpA8sF6wo+idlAxZV8Y6yPDZMJOKJf9uRaMfulE6I+j/0JErtQbuvkkt6SMH11X5uUqm553oGwHz8iQjD/alPVT2A2dUUDFNwo9QgtWH+2Z6+bA5BZHUeyChvQtRq4N1xKGQv9011edpE+8lCs7vWyCwN8f1YA6P3V027S1Z0MY7Rt+utMErgzIl5SWFZU4NWM+yuqPHuJc6EwAn5xr6waKFeIXs8MMhxE/BXRUPjIeKIEHVag6wPQoEOE7MDKJlv2yaHwNXFXWbu6mRvmQoIiOS6sOLibSbsHyIGuVjUtbfaNB5TpFP+eHcG1l0GMCUwJ3Yh6w=="
 }
