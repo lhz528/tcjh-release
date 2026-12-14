@@ -1,7 +1,7 @@
 {
     "version":  "5.19.07",
     "date":  "2026-12-14",
-    "note":  "TCJH 5.19.07",
+    "note":  "1. 外轮廓统计：没编号的对象按已有编号补齐，同规格沿用旧编号；新增「列表含旧号」勾选与「拾取已有」按钮（先框选旧编号，格式自动反填面板）；规格不再按大小排序（按实际摆放统计，不旋转）。\n2. BBI 改图块基点：块里套同名块、动态块、上锁图层的同名参照都会自动补偿；改不了的会点名列出，提示手动检查。\n3. 文字对齐：一律强制成左中/右中/正中三种之一并垂直居中，不再保留原有对正格式。\n4. 更新弹窗会列出本次更新内容。\n5. 批量出图同步到 1.5.05。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.07/TCJH_update_5.19.07.zip",
     "sha256":  "3F363D81BE7B52AB704EB1AD91A37582EAB0684FF6B7609EC323CEFD61C9E748",
     "files":  [
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "gMPTapgZJNGvDZQizwhXuzFEbEmXvnHUzL4jBBs5GfYrC+oQ1TQiGTx8aQOzRTXDZk0Yx06Lrq8+PdH9UCFF2vGGsIFYWFkgz2K9v4o5BnvBBI2fTwPxwGHta+TCN+q7PD06pVjLt3ncy0+ZFmGKlnZapl4WIAVgN+oMH97RqrXkBCivnBMwF5Q0BdMjJPppoSaM1r/qfuyK89APuej4JZTC/czvC2hmLKVe7jpQ2N8G/oXh/tek8HuzJNbYkqX/2S1mL4bSCpxCMDbZAoeXJ7tsdhlP+jM3M87qjzuf8j8MRzidkw+Tf1X6X1BwkuZZqGyLYyRSL/g5iLfGVrKSWg=="
+    "sig":  "rj5f2Lo4G8jqBiSq0NWyWN9tmyIuTfooXdt3NOLvRgIrbtNCK0+ndIyDfu6Td/myeyVuib1rG/H+R4wM52a6UQ7rgAklg48ZYVs/k49EEMk61+71MWAjeZykUUrXMoCA0sqPdw68a1Y0KbfpLO6vo+Fie29TnM85EPizBsT/Pt1UXmhwdWPU/dn7gaD+vuYCHqy4QqPkJhBqRGu5/Lz4Z3v6QN+7O+FXzDEjDGd19SvzRexbAT8B6PZKhsSE/SdcyQ6wip1f5jkjI/GyaZXdZ+C1kkZZnu4j+ln7319Dbms43qlpnsZYSDD6ZsgyqKFwBMnDpZFJzDo99JgWMrTegw=="
 }
