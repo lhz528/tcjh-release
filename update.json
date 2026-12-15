@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.07",
-    "date":  "2026-12-14",
-    "note":  "1. 外轮廓统计：没编号的对象按已有编号补齐，同规格沿用旧编号；新增「列表含旧号」勾选与「拾取已有」按钮（先框选旧编号，格式自动反填面板）；规格不再按大小排序（按实际摆放统计，不旋转）。\n2. BBI 改图块基点：块里套同名块、动态块、上锁图层的同名参照都会自动补偿；改不了的会点名列出，提示手动检查。\n3. 文字对齐：一律强制成左中/右中/正中三种之一并垂直居中，不再保留原有对正格式。\n4. 更新弹窗会列出本次更新内容。\n5. 批量出图同步到 1.5.05。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.07/TCJH_update_5.19.07.zip",
-    "sha256":  "3F363D81BE7B52AB704EB1AD91A37582EAB0684FF6B7609EC323CEFD61C9E748",
+    "version":  "5.19.08",
+    "date":  "2026-12-15",
+    "note":  "1. 修订云线只保留 YX 快捷键，取消 T065。\n2. 批量出图同步到 1.5.16。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.08/TCJH_update_5.19.08.zip",
+    "sha256":  "54973C7714B15F212BC3BDA1E7941F0BE0DC6FC5961225071BE5873B6DA5693E",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "D4181FB24FE1D0DB8D1C78F87D9F4B1FDAFE57313CC826E05BC58F28B099A348",
-                      "size":  2714624
+                      "sha256":  "255299F2E4D270FD1105637720B2957A8620A795A40AC4AC8B9AF26D1960079D",
+                      "size":  2715136
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "D6C65397AAD82EA2B9F7CE3E0EFBA99164B209AC5A16DD71465710754329723D",
+                      "sha256":  "486B1DA4A01C932E3746E2EEC0E45C1C08E07C52324D026A737CB122E35362AB",
                       "size":  86528
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "F3C397CF8C5799074722E8658D3719FE99B351C14B259E3FCB3BDFC6B075AF81",
-                      "size":  1325568
+                      "sha256":  "730C86F3C4E9D69F098EC7CC891DC83F8980986030B702FADFAE3E7B295D9FB0",
+                      "size":  1482752
                   },
                   {
                       "path":  "Plugins/Z263Tool.dll",
@@ -81,5 +81,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "cxdGhrQQGe2Zv7YdfhO6+qHQ8ehHDbIr6gR31fvnJfG7Ug+7bZjDj7SGNyfttQEC/j2XQKaOYjzZ/go3H64G59Fccj4/RVHUuI0ZP2OXIQlSxnqNJQIC8cSYA1UkVHJ4pH4mTUQtjkOThzLwoU+uJUKngL2h5mHxEWNt7aMPzu55tcGFPRK2Ep6WI4Tt/qA8LWBY5dE7GgrihIpIOLhx8On1yLhmiUcK6jj+IMKxV4q0GrIIBSFu/Yi3CMuG365s7/dmfYaSUPFSHPRY09vBP3HU2Bb9BndS4/f+E+CgK1WqOw/gK0ppvPl0SB8n6CYr4tJv3JkeDJPW4tOgI6oYhg=="
+    "sig":  "XnHW0UpJo96omazhcsl8GHk46s47n62S24EZ+C5Yl3933tHg9bBwuCeSWv2v1BlXE5lUqjB9rYX7rvn2J00813t+GddYL+nSLln8atPW2Y9r6MFhPkr44csPDqTNIooY+ORkB3e0tdPsKxEpCzz510S9sVVN+yh1D72edIpQcxEADJrBhUvZK/+eHppRqHbDqmVxg1X2YfggpN4pgHuuzBFiXHCPYFyLkOHKs/YUyBg2roV48JWa7feax2BYgYz1eudR6fNV6FX7YW1oszgvxmNHUsTil+xaCDcdV9qU+SXjx3DBYiW+rsUUpXPefvWPVUGjJ5PRbIiIQMojlX9+vg=="
 }
