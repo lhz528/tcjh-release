@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.11",
+    "version":  "5.19.12",
     "date":  "2026-12-16",
-    "note":  "1. 移除旧「输入法锁定」源码与入口，大德输入法接管 T112。\n2. 自动更新/安装升级后清理旧输入法锁定的设置与日志文件。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.11/TCJH_update_5.19.11.zip",
-    "sha256":  "4A59573186EDC294080019DBF4C9CD9A1750FB880FBBB6A257ECF9F6F25DE4DD",
+    "note":  "1. 修正大德输入法面板点击无效（命令名改为 SSSRF），T112 快捷键不变。\n2. 自动把旧快捷键 T112,*ZWQY 迁移为 T112,*SSSRF（含系统 PGP），升级后 T112 直接可用。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.12/TCJH_update_5.19.12.zip",
+    "sha256":  "E0669E85C328BAC28A352032356CAD8CCD6ED43489ACADB8887B1D124AAD49E7",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "1E635B7C8B20DD7DD18E77473348BE6B1E8B5A3BF330D8F1907655023CDFE0FA",
-                      "size":  2695168
+                      "sha256":  "4365C08FD0EB9BBB09E45D667921B4E429FEA8EE898D6DF98C581471EAB9CD4D",
+                      "size":  2695680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "3A07F5782D7ADD4583468563F6B8A29030428F402B894DC81879E47CB8281286",
+                      "sha256":  "B0219B53F4B6DD6534AA31E0177A9C602959C39F4666A6F11A79CF00FC1807EE",
                       "size":  86528
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "NyeCIEnunLOzLlRJHHz+sHVQyEQuNI0CuR7iTjG7AAg0WtyUZi112pnW28Lxb8wWsM52AsC14BjH5/OCBpoFYpL6mNFxOgNAGeayas5ZpK+CW55Oi7p+Hwlt8Xtf5EwNKv+jKtgxSkadjTKro8bi8lQfSNOY2S8HG87Jii/d8XvKWD5KOS3wFOJsLPL6VUcZcWSfhsfJlPObpjbgvqOdvXxMTCk03G5WO+eSdfyIa4J17i42htlMDny2v1s+Xf8ei5jESbv8IX30SoSU302WsXaQ545qbm/YjRPaGPJ32cN7VddV0KuR/hdPG1t3/P+mxCdgy/TYaA0Nrodg8ajceg=="
+    "sig":  "fyrVUc5kQ3H7uIjwQwLGNLo/ylqjXfRNAtjdsBfcohpi9RlBQd+dZkp8UPHNc2VB4+SgXUOY9vzUBlKBuZQqaO1CYvCnfgDxhyUNY0yDV6JHr2gDSU5xbjq+Q0Jv9d+H6KPElIBrFurz4iIc3FQ3uAqBRpqNKUIbtmImIF/vinNJ5MKbA8w0H8uaVPg/LBZGExFH10DwNdi6hGbwqBI9y+2fF+QA644PLC04RhnDFviXol6nZKJXh2DIwjY1MDSrK2vi2IOQbn8tnN4DEt/wVztwEApOeDs6Z0hODQA7+kTZ+1gmPQUbVY/Xme7IAVsHYPx7rB20aLGjDhgHkdm9Yg=="
 }
