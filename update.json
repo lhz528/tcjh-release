@@ -1,7 +1,7 @@
 {
     "version":  "5.19.13",
     "date":  "2026-12-16",
-    "note":  "1. 修正大德输入法面板点击无效（命令名改为 SSSRF），T112 快捷键不变。\n2. 自动把旧快捷键 T112,*ZWQY 迁移为 T112,*SSSRF（含系统 PGP），升级后 T112 直接可用。",
+    "note":  "1. 升级后首次启动自动同步命令清单：12-9 行改为大德输入法/SSSRF/T112，保留用户自定义快捷键（第 7 列）。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.13/TCJH_update_5.19.13.zip",
     "sha256":  "61112F718698A0278592EE8616EA18BB15E11649D902BDD00C6B3AB6F1DD27B5",
     "files":  [
