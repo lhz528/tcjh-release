@@ -1,9 +1,9 @@
 {
     "version":  "5.19.11",
     "date":  "2026-12-16",
-    "note":  "1. 新增「大德输入法」替换原「输入法锁定」：T112 打开设置面板，输入命令自动切中文、命令结束切回英文。\r\n2. 文字对齐修复：属性文字按 74 垂直对齐码生效；连续对齐不再下沉 0.028。",
+    "note":  "1. 移除旧「输入法锁定」源码与入口，大德输入法接管 T112。\n2. 自动更新/安装升级后清理旧输入法锁定的设置与日志文件。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.11/TCJH_update_5.19.11.zip",
-    "sha256":  "DBDF95553A193C2367E7AF7527739BCA017352E118A2E34DE646227000A8024E",
+    "sha256":  "4A59573186EDC294080019DBF4C9CD9A1750FB880FBBB6A257ECF9F6F25DE4DD",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "opTWKk2FIoC590GPO+ysl0UGMIcabu0niJgql2SN1fKwWxVAw1Ri6kZiA5F6zDj036ythPq3LQvGXyBEbUE+j71cV8/qGpG+yzYdUYvVVQwFQ6vAxGVQQlAacDwgDEWM9ZTuEk4hS48P2rICG57UdBb5CpzcxW8HjXv0+cwAvRnoy2p74yurD5GIhsT1A9SNkmiKfmwOv2zIri4urPSbfJ9y4J7I6s9GY55vF2lX4eBfQCHN3xzfMYxt3ak+pWrh/UNQ2jSwXptHcT3xB+qADsNApBib8JLU3w1BLnDkQcxNb8Fjo6oxVYnELXnMmHKpU7Je+xXQ05piCLwf01/wVA=="
+    "sig":  "Kf1XIW5R28xq2ZWrk+6SvbC6nBgx+K2Opn/TyGcWgtyHbUPA9o9bfp153FZzokkpmAIplN2xVce/uUhXIUdO1/EkbhzFvdizNmRsmEGzK9CRn/Lu0tibNxrZ/FHDBAccJhFghcSBLjR2oZlkWTPDWGFeSk+Ri4TYnAW67N80cNiaUPqAAEmiket/V8O4hGUmyZqA0cERs/mfX6sMLZjMLyTKn3bkBVZy6VP0lDVDiAQ3m0FsoI99YY2a+4Z1qkJUgFcGfEaIR6whPYxMzRJNacHl0LCZ9ECKpluNgHFB7UZeAsK8lw4TozuV8gD/+I4/npdKV94vmNNtsBKxsrT/CA=="
 }
