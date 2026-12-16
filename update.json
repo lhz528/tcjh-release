@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.12",
+    "version":  "5.19.13",
     "date":  "2026-12-16",
     "note":  "1. 修正大德输入法面板点击无效（命令名改为 SSSRF），T112 快捷键不变。\n2. 自动把旧快捷键 T112,*ZWQY 迁移为 T112,*SSSRF（含系统 PGP），升级后 T112 直接可用。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.12/TCJH_update_5.19.12.zip",
-    "sha256":  "E0669E85C328BAC28A352032356CAD8CCD6ED43489ACADB8887B1D124AAD49E7",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.13/TCJH_update_5.19.13.zip",
+    "sha256":  "61112F718698A0278592EE8616EA18BB15E11649D902BDD00C6B3AB6F1DD27B5",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "4365C08FD0EB9BBB09E45D667921B4E429FEA8EE898D6DF98C581471EAB9CD4D",
-                      "size":  2695680
+                      "sha256":  "518816EC5CE0AEABAC0809FD09534D00576638E92858E03B9361090962AB51B6",
+                      "size":  2696704
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "B0219B53F4B6DD6534AA31E0177A9C602959C39F4666A6F11A79CF00FC1807EE",
+                      "sha256":  "429AC350321ED305C94EA1C9F3A8A39CBD428684F8524C6A4B78B3BA49BAF81F",
                       "size":  86528
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "McJ2ov2gesjBUWPuLf3+G4iAMqY/13lMAOGDlw6Syzcre5FlRFPPTZ0MwIvnF5Tb8ifHlzWK1jz82xs+dRSeJMtm3fzWgGIGAst2gomrroluaW4vpCXuXpaQ7Pud45YvnvV+BuXjn7lhEJEkZbZBxmNVC3NCAJWkuFn11P2cQy+VCxKqpRcylN5pwa6S8DdBjszRHfzSY1tBzTDUhThKBxPOUYKpB1RBJnKJbZWeTV5o04AdWudwtwq4k1ZkOd0O6rRnNLVxUtUn3+5kz9vmdC00KcHWW8JEEkerX5Wcn5Hb8VdzCxriGTFqi40xcp+vOF+ldJmnfI7IPbivICq+kw=="
+    "sig":  "oPWE+D7xX2LZYBkvvtLwNPEhjWv8jY8BmeI/yJcDb6JSyfz1GNdRbBzfHrLFNUtgiji/+rPlFrCUrsAyVb3UMl0YQHQoVceM4W6fxL+vF1B7C+wKOdfSMgtrVMI3QJWO2Rx2B4MxqyZB8gcS8mg03+vqdQBUHwI7LCFeYZznSVbOPP/xY7sk84OPLTE/ZVLcvAbANip+5gxNpuP3oPwDbf5wxGTKT6wnkldfqX5BgOJAGwqLcI0Y3TKy09XRoy7Os22dv3zyqHQJaPyIZIVClU8rlKy+RhiTYihC7m/hks0/pfkplORiKtVmpa0rQbTundn/VylvyvNE2mXRdQTHbQ=="
 }
