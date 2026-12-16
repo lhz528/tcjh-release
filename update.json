@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.09",
-    "date":  "2026-12-15",
-    "note":  "1. DDAA 标注文字默认位置修正：按标注样式「垂直放置」判定，支持线性/对齐/角度/直径/半径/坐标/弧长等 8 类标注。\r\n2. 选择易：容差改为可输入的输入框（默认 0.001，输入几就是几毫米容差）。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.09/TCJH_update_5.19.09.zip",
-    "sha256":  "43593E18DCA2F1374B0AF5351F8F0577C03BF2B92944EC2BB490206A5EBFBAD2",
+    "version":  "5.19.10",
+    "date":  "2026-12-16",
+    "note":  "1. 新增「大德输入法」替换原「输入法锁定」：T112 打开设置面板，输入命令自动切中文、命令结束切回英文。\r\n2. 文字对齐修复：属性文字按 74 垂直对齐码生效；连续对齐不再下沉 0.028。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.10/TCJH_update_5.19.10.zip",
+    "sha256":  "5269CFB283575DF8B8BFA24F72949A8507AA9D4FC57EBA8B137484F1F8FB5271",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "B7FDABE9C95714756E7D73F0830D594D7A79C6DB6E1562C667F45784EAE9C493",
-                      "size":  2718208
+                      "sha256":  "2140A98AED90211D2C7003EDAF4A58B80363D3FA6B3BF93574A6D6A9B7E0CC03",
+                      "size":  2719232
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "C6C7A124CA451852884FE7FA92A8C0A591843CD2A49A886A3D3D15BE51BE092D",
+                      "sha256":  "24C9ED3D618FBA37D1CC70924A9B30964E1FE80DCABDA873B3A332DE1D9A09F9",
                       "size":  86528
                   },
                   {
@@ -56,6 +56,11 @@
                       "size":  1482752
                   },
                   {
+                      "path":  "Plugins/SSSRF.dll",
+                      "sha256":  "A3AC68AA6EC528338FA042B5B1C25987D5272D49C7EB37DB77B1BE48DC17DCF9",
+                      "size":  33792
+                  },
+                  {
                       "path":  "Plugins/Z263Tool.dll",
                       "sha256":  "51336C15DDCA36DD05D55C2020CF359BA0FC44634893DE8E8A444932C5816FB0",
                       "size":  19456
@@ -81,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "MQ9MQv6aeCb8LM1Mo8t43JcAmhVGVKaOrmQK6hBNCaR4sd3ECqhMg21gdUvufpr6hls3KCOdAoRdRv9iZ1KeUNGDA2Rv+KrksiMXmKjPLYeuBhWfTvg7oMnvZvABTGsKjj7jXzOihh4x4lBYOwmrl0vxIaPE/qbWOzcbwfXj0JdfQCbpD63Q9zAboUiXOQAUjlwcs1BxrQl8Lm7uxIq1e9LQjvToxalRQ0Q+BOc9N5GmkAsPHOn+FuP7QOy2WQP6q4p8Uros3crS2+ruRDXWdte0bbv8oaho3jz/7UvgstjaW8KD7J2UQKLmfB26CQWej55dsqn4D3tHk5crZJMtwA=="
+    "sig":  "bKgWWFpW2zwHPfTnKzN9n9GyV8FEwjbzWRv6bH3qYwQEVzdkNyod7+ylowz6wwndCpGlot1UHP6WdtGLObQJRpaSkyCv0rYfVDNIqdxT9UTVuB0H02rX/v2ad/zodMtdRK5P7vctwomtvScij26xEnlMHX8FdMWwvjYrnhNfAah3DDTwyya11/64AZCCM94XmO5Xvxr/W+YwRwbHOqbBKXP2nd4oOM1vE3lxKp7inaBOcKce8csBWPsY2ew7jq9X+6NRxNQXpgHeICYxZjj6RUh7IgH13wbSGy6IGczoOUr+l7Xrsjc4bVCk6OYTJctmv+kudERNXUI2Stmk7xRGHg=="
 }
