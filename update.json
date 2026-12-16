@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.10",
+    "version":  "5.19.11",
     "date":  "2026-12-16",
     "note":  "1. 新增「大德输入法」替换原「输入法锁定」：T112 打开设置面板，输入命令自动切中文、命令结束切回英文。\r\n2. 文字对齐修复：属性文字按 74 垂直对齐码生效；连续对齐不再下沉 0.028。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.10/TCJH_update_5.19.10.zip",
-    "sha256":  "5269CFB283575DF8B8BFA24F72949A8507AA9D4FC57EBA8B137484F1F8FB5271",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.11/TCJH_update_5.19.11.zip",
+    "sha256":  "DBDF95553A193C2367E7AF7527739BCA017352E118A2E34DE646227000A8024E",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "2140A98AED90211D2C7003EDAF4A58B80363D3FA6B3BF93574A6D6A9B7E0CC03",
-                      "size":  2719232
+                      "sha256":  "1E635B7C8B20DD7DD18E77473348BE6B1E8B5A3BF330D8F1907655023CDFE0FA",
+                      "size":  2695168
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "24C9ED3D618FBA37D1CC70924A9B30964E1FE80DCABDA873B3A332DE1D9A09F9",
+                      "sha256":  "3A07F5782D7ADD4583468563F6B8A29030428F402B894DC81879E47CB8281286",
                       "size":  86528
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "J7yMCpaVDD1fYPLur4eBcDUC2Zlj9VS6DoqHBdLrFnR22625MAh084DO0+qPy8iB4Hrq5SGTplu05U3LWnVwcYK7XUF0BsmDIV/ArD0Jx+Gkw9s+wqcl4UZEfNNXfQO7juFL49iQUQtbgXW4x4WXPzfG/I4n0oBpYuQtjkVjQzwPSZJgXRnKPdTL5m4N0UiEJDN/Eee6hr46ZMSDfy2SGbDXpakNImAUq4K0CAWK0zwNeIY7QMySRPCQYG+/2jax7t1Syb5orRKv903Bv+3aoy/6pOzdpRFY+pzP10RKA6sJAb9KEcCIiVsV8J7Ie9icDxpNfUhh5ywEinoEFx7Zbg=="
+    "sig":  "LEYa7E+XupPcJWOSbFStU1TFNt111zPnQsNNOX7CONsN0AS7RH+JpaWX0bkjty5ByPQL6tOmHHnCVqGdCDr4R7+/MxaHKkYhUYqMF3k57S+qySMkwLThYJFYRrvuAKAZ7irznN8whH9osvjzujJZxB3XbukLO/bfgAqlwhpL/VdR3WP8GauUgxAmnXbiELnRJRS23sKAjLK6lTEwODyhhmZFrkCkfYvsltHsiqHlh5F8b+vJGnEj+D+FAe4BPPlvmkpSDCmnZPfvEnOUqP/TpxK9zW+RvRhuIrwYvnPDUs3A1vwfTZ+AZq1P0bCOD5YcOY49E8O2IAjjxwIT2hGPkw=="
 }
