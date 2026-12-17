@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.13",
-    "date":  "2026-12-16",
+    "version":  "5.19.14",
+    "date":  "2026-12-17",
     "note":  "1. 升级后首次启动自动同步命令清单：12-9 行改为大德输入法/SSSRF/T112，保留用户自定义快捷键（第 7 列）。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.13/TCJH_update_5.19.13.zip",
-    "sha256":  "61112F718698A0278592EE8616EA18BB15E11649D902BDD00C6B3AB6F1DD27B5",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.14/TCJH_update_5.19.14.zip",
+    "sha256":  "09318CEDEE212C2606282A2545B1D84FFD0769F1EC2832D42ACE4F143410741C",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "518816EC5CE0AEABAC0809FD09534D00576638E92858E03B9361090962AB51B6",
-                      "size":  2696704
+                      "sha256":  "B8A78D58B6E9D18F7C5B96B0FAA13C108F296117C528C49E2E688734BE8E7E71",
+                      "size":  2817536
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "429AC350321ED305C94EA1C9F3A8A39CBD428684F8524C6A4B78B3BA49BAF81F",
+                      "sha256":  "31728130F6FCBB24758745D00371BCFAE0537AAF2A2597BECFA85461BD7C447F",
                       "size":  86528
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "ks48QlUxN0+AoxyQJ5bRvoY6gqJ2oGuMzJVoT6wQvLAWo6QKnE1gLv2wbiAxgDMNs/K+jVSfMJzrRWZ6fKRG8bo8AIy83paxWFQjvLXLxxr4jDTKWqn3kUB4oqsC8RtSz9WH4Dv2z80daL679tLRLX//gVj8LhujNECruE9XUxa2nWIYcjO7klMEURJczp9VOaMDemIvDOzhMEeHSyV5QmogUov01KS5fAUmuYMUCdHSlnBDnLZkizG72hU3giV2iFzRDxypa8JfU4m/1zukeIDImKGhnFDuPKhvs+/spOxhmnA1aSyJe/2wNRgBLoyNsCltsi4q78rLiZObjj9oKQ=="
+    "sig":  "isrMMWy4QbAZcoAUdoCVYIu3YkN9dLeXMlti0VfYUdMgmumn2J6vfLt+2geHg9I6TbjYiyoqc4KT581Xnhb4flL5CTdD9ZEH7o9jKOxTBnRpZcBZzNVyKQPeJX9gU0Ek5Kf4l5wyYg/+AoqDoDO10slqerpn6Hrn3hre+1Q7sdG2TtTEKbd3eGVM2aQCrNEpGUJsAH0oKh7miiBsIm3F89C0kC+rq1qjUsZwXhFkNipqIVHUseWMYO/rHYKYu4RdSF6Is672058FGzqx8Ci2OylJpHDyhKGjv6eCnlfl3ypZB/3G45gMrUXsh2+o/S87Au1aNz/tOLxificHP6chmg=="
 }
