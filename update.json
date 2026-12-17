@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.14",
+    "version":  "5.19.15",
     "date":  "2026-12-17",
-    "note":  "1. 新增「翻译助手」（其他工具，快捷键 T195）：ZZZFY 框选翻译、ZZZFYSET 接口设置、ZZZFYDICT 术语库；百度/DeepSeek 接口保留，凭据不随包分发，请在本机接口设置里自行填写。\n2. 自动更新：更新成功后清掉 _update 下本次的版本缓存，启动时清理遗留的旧版本目录和 zip。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.14/TCJH_update_5.19.14.zip",
-    "sha256":  "23E2F3C270EC33B1A917D004A95101AE1FCEE5AA19905BDBD9C2B64DFC9948A4",
+    "note":  "1. 翻译助手升级到 V1.5（其他工具，快捷键 T195）：主命令改为 FFY（旧命令 ZZZFY 仍兼容），点选/框选时选中对象立即蓝色高亮，结束或 Esc 清除高亮并恢复拾取框光标；接口设置 ZZZFYSET、术语库 ZZZFYDICT 不变，百度/DeepSeek 接口保留，凭据不随包分发。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.15/TCJH_update_5.19.15.zip",
+    "sha256":  "4D877B5E239D14B2532AADA0A3720386AE7FBCC32E7A7A45B9F5F6554103CFAB",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "B8A78D58B6E9D18F7C5B96B0FAA13C108F296117C528C49E2E688734BE8E7E71",
-                      "size":  2817536
+                      "sha256":  "9435CFDC13F61A3169570B10D4FE4F311F88A98758BCE8A23F622818CEC69073",
+                      "size":  2822144
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "31728130F6FCBB24758745D00371BCFAE0537AAF2A2597BECFA85461BD7C447F",
+                      "sha256":  "98955FB1403A3C6153A5A12C2D9DA017BF563197E90F62190430AC02134E3DB9",
                       "size":  86528
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "ID67THnVf4pi/eEWTYDiQlCbSVfyQ967ZN504MMlBpP6Cu8YX8KjJbgXfvJToEwv9t06ohlWsG0OQYFRaF9CBdaGKdhPffTGQ0pVsDqQ2ZwIchv639+FMChp4ZSnj1XaoMwa6z0OZ5xa/U4PogoTNDtCYGDllbiiquC/0QbNHU2nYiRT5CYLcADkDUfTkK6yHVVDTPV3S9lFqVTF4stgaZ5mTBdwGmI28M3hwExXZvt1V4iJZAUwADMxJIMZIx2tcW0KJ9sDk4t+6/t1g7VrGR0M4nLpLKBjlGIfwM1SyHb4stijGMzvivfpsYWXmt8ENpZFkLeUM4p+hd572NfA+w=="
+    "sig":  "VeWTnPXanNsGUnPW+FjJK0elydhb0NBUnFffOck5T3+dAotfKJGxjsfgaLN8K3dha0xCJ7TaT5XCFp3WABzoU7p7HzT9VOIm3LSO5R+ssPuyjyezyIuFJpDQ3Iqc9pK7mc4RiycWOg1CWQCoZHQKoO1s5gcZvkLiHXrbD6Vb4cZDiQJ7ue0cXWAPuEy233o9sMt3HMyHC6L6N0QeqKI6qM8V4egI/eW6jcY13x2SCv8mkeLKyo8H/Xw8PBD7pX1JEfUY4oC3Py9XM/sEOofM2cXupHvaTuyTNWXiTjIGzMGmsSZcJ0f66WkB4XrQKMqliv6V+RMsLJuCnpO8P7vvcA=="
 }
