@@ -1,9 +1,9 @@
 {
     "version":  "5.19.16",
     "date":  "2026-12-18",
-    "note":  "1. 翻译助手升级到 V1.5（其他工具，快捷键 T195）：主命令改为 FFY（旧命令 ZZZFY 仍兼容），点选/框选时选中对象立即蓝色高亮，结束或 Esc 清除高亮并恢复拾取框光标；接口设置 ZZZFYSET、术语库 ZZZFYDICT 不变，百度/DeepSeek 接口保留，凭据不随包分发。",
+    "note":  "1. 翻译助手升级到 V1.5（其他工具，快捷键 T195）：主命令 FFY，点选/框选时选中对象立即蓝色高亮，结束或 Esc 清除高亮并恢复拾取框光标；接口设置 ZZZFYSET、术语库 ZZZFYDICT 不变，百度/DeepSeek 接口保留，凭据不随包分发。\n2. 已移除旧命令别名，翻译助手只保留 FFY 一个翻译命令，命令清单同步为 命令 FFY / 快捷键 T195。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.16/TCJH_update_5.19.16.zip",
-    "sha256":  "93D066D8E7B3BC1F0D6CDF73282C7A5AEFD97EA1A2D0E7D4B4ED344AFCDD1F73",
+    "sha256":  "77C0D42E1052EE3F6F27DA21909E60B5C78F2C989C30A7AB0D2103BEC9B0A055",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "RkA6JsJ2dmg31CQemywo16w11ra7uyUOZkDgB8/IJhvQ4BWvCiNV3ODK+QywRDLqVLXiIYnlTdZlx7Eb2M3INS/YGzXnAhnCaxZQtUfTwWL6HbL3NAcWX7W+xwPmW+CdyCzEU/6Yu/uRzdtqzKQDh/JFgvObXUsOVm8nvVLIRm05sat7ccrHs8Mejh4lsVd/6wvAQli11OIgFqT4QK33Op8XSuDDxhYsXqyiK30GHpFftAmItGdJAAaC+/QDt9DsqBzPMUiuJp8cXRGtNju3t7JzFOWl9Ea9fD01NDqpBh/3kU1NIr7yknVYZxaBt1N9vAo/Yd8Gfo1Wu/hcSVXlKQ=="
+    "sig":  "kLC+dlyI1vod+LwKdy0grUoauEN7J8sZRQG9nE00N928nWuml/RvRXJX5bb/xNUg0OEvYVdHZ3QqqffEBKLic6nJproiRuXTyyqrwcC8QBcsvTqRqBFkgx5dbYhEEsYYZsW+ExRqh/bNbie+LXbS3WyvnnuXoMvQiEp1AdRMWg8AlN6FNAiMpWOPREqHwjVXvNJcZj+/9hUzV4zT4F0E2lt1e108jXvSpYtB8Gm2XY8MWTdfBOfdYnZjgi9cTMx5jx49SmpzTsMDZpM+KisvfUF8pbSQOgWa4K8BmCOU60/5RXweBCnB+F973u44MS7swgSr+7USd6meRrYD/m3H9g=="
 }
