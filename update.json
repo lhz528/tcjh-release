@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.15",
-    "date":  "2026-12-17",
+    "version":  "5.19.16",
+    "date":  "2026-12-18",
     "note":  "1. 翻译助手升级到 V1.5（其他工具，快捷键 T195）：主命令改为 FFY（旧命令 ZZZFY 仍兼容），点选/框选时选中对象立即蓝色高亮，结束或 Esc 清除高亮并恢复拾取框光标；接口设置 ZZZFYSET、术语库 ZZZFYDICT 不变，百度/DeepSeek 接口保留，凭据不随包分发。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.15/TCJH_update_5.19.15.zip",
-    "sha256":  "4D877B5E239D14B2532AADA0A3720386AE7FBCC32E7A7A45B9F5F6554103CFAB",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.16/TCJH_update_5.19.16.zip",
+    "sha256":  "93D066D8E7B3BC1F0D6CDF73282C7A5AEFD97EA1A2D0E7D4B4ED344AFCDD1F73",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "9435CFDC13F61A3169570B10D4FE4F311F88A98758BCE8A23F622818CEC69073",
-                      "size":  2822144
+                      "sha256":  "088978F3C781C8063DCEB7EE31F62935159801C05F1863774BE0F167E7F66FB7",
+                      "size":  2821632
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "98955FB1403A3C6153A5A12C2D9DA017BF563197E90F62190430AC02134E3DB9",
+                      "sha256":  "96052FD60F82C36A8755A2F75B2B90C1C41FF4DE6A4056EF852CA9E96E6CEE03",
                       "size":  86528
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "rIuYpjylzZx9QyMw+m9yxvSFDpw4lAwM3J7iOL9fJ253BkWDdvVDLooWzfM6+bpK4si3JOJUnj9T6BrDEt50F0H3KuGRSpqv9hSxaSW4AiMeNAOA1lG/laaitEeEce0wbIKXuagcvSNV2D+FY06qHRwIC8KejJ5RBTCf6jRhusspYIL7CsKXdPwrNxo91AMCkQOxWtPMN9/XYdI+SDtg3nHC8dvUpWBg/iTg44KPcpcge1zd/L6mqa+9BLwhtQvL3O9tq3u9WUU3KGAnxyQJsschQJExIcaan8e37CK8mSNTBgy6vVD78QGxk6MNvSuh5OtAZD8vavZym/b3jRApiw=="
+    "sig":  "uAay3mtBCLOkvoZf+9xa3cc6sG2sm4+/DPE9O8vs69DaHkFU26ysbZea6cG/c4mmE8726NrjK2XUYqBFQ/f38l/1KXCb3wPhqbmn6hUXsz7V0w2Z6KfkYWx+9GRnOEYvNjJpPwcOaYrm19LPSYeSiulFUdz9kng+/6mTh83bHQmQMkIfnE+pgEI9U7rjG+OwgnX3p1Xz03hvWyEw8gTlrNMjlvZuZ65CvAUcZtXZ3enyhSsLVaWIVm6y0kByIL/3U3BES82V4sTXLQ2mbIFo5JadU63o7XST1L8fm8TAVZzlnfSVmn08x+oPK1bPPQ9kgTOFfG7N8KqRtrrEPEa4jA=="
 }
