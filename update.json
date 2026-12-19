@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.16",
-    "date":  "2026-12-18",
-    "note":  "1. 翻译助手升级到 V1.5（其他工具，快捷键 T195）：主命令 FFY，点选/框选时选中对象立即蓝色高亮，结束或 Esc 清除高亮并恢复拾取框光标；接口设置 ZZZFYSET、术语库 ZZZFYDICT 不变，百度/DeepSeek 接口保留，凭据不随包分发。\n2. 已移除旧命令别名，翻译助手只保留 FFY 一个翻译命令，命令清单同步为 命令 FFY / 快捷键 T195。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.16/TCJH_update_5.19.16.zip",
-    "sha256":  "77C0D42E1052EE3F6F27DA21909E60B5C78F2C989C30A7AB0D2103BEC9B0A055",
+    "version":  "5.19.17",
+    "date":  "2026-12-19",
+    "note":  "1. 批量出图升级到 v1.5.21（其他工具，快捷键 T084 / 命令 QWE 不变）：高级设置左侧分类标题改为独立灰字标题、不参与选中高亮，并修复「套框图块库 / 图框识别模板」跳转按钮；同步 V1.5.17–V1.5.20 的改进（按批打王 1.6 复刻十项功能、斜图框识别修正、按图签文字自动转正、高级设置导航分组与界面补齐）。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.17/TCJH_update_5.19.17.zip",
+    "sha256":  "9066C1C02A0ECB039FE2AAE8B88220D16733C6ACA6C4A78E911AF4A248978E6E",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "088978F3C781C8063DCEB7EE31F62935159801C05F1863774BE0F167E7F66FB7",
+                      "sha256":  "39EABA8E260E3483ED7CB0508A2BB612D390716177947EB8199728CE5A496BBA",
                       "size":  2821632
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "96052FD60F82C36A8755A2F75B2B90C1C41FF4DE6A4056EF852CA9E96E6CEE03",
+                      "sha256":  "A343D4AC18C44C42EF241A45E93E14DC1E6BE412A2419875DB600F3BA6F69CAF",
                       "size":  86528
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "730C86F3C4E9D69F098EC7CC891DC83F8980986030B702FADFAE3E7B295D9FB0",
-                      "size":  1482752
+                      "sha256":  "74BFC7BC7518A48DA340388908D435C1B8C53AE374A3211AC6A3450823C58590",
+                      "size":  1518080
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "b6i74awH4qOtkQNWsoobJ/MC3FY8EttZmu3phTZz3iXmCIRYo9edK5oN6vvnwppKm1cOsJvsOsTejsSkr+ll9Bcp1H6dJuta72RMpGOjgSMe3Vl34sIIklPNnxk964e85JAbAD4BIdjOu++M3btqzemaNdJYLLOIKx+QCW8V5iXof5I9G78EfJU/pMjrrRpz1aYd6X6Yvt5qh0JJQ6ZqqYvKspNMS3uERHvLWGo8a4P9XWpYdt6JSact8liVY0Vasma+kbW8RMSSvrtnU/M9Q9TwSPf299Z5uxYrr7jOzyy0YnAm5y/rbK/znB+0YewYyeK6x2gXqmioBisJ7KVcKQ=="
+    "sig":  "HvIXEXNNRRvvNvMsawRy7AeTSk2k6UNDz3DDhB3G8r1NVAdprXUVJXj3GJh1Cw+m0B3h2x7+Q1XVrhWXG52svdFTmw1We1OW+R531oMu50xJmp71ohgC63J9xKu0ZTP0/1UHtY3rgJCTwRzOx3ONwPiwMr8eEh6OJjrRm0s9GqJzcAm+1NXpIdN0mRZR07Xzq1jmg+0PGPR3XXlXj/jQdnS7F/A89dgxpvEKUv/UasqTS3zGTjJBHd0b1hhkdJTGFuYUWi//2hE/8I/L1FpTiyES5SgoXwJQKZNYkgBU1381iaEkjnCpTohpq+PbCW6T6vbcYsxivqyJBgA/n2Fy1Q=="
 }
