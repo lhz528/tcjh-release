@@ -1,19 +1,19 @@
 {
     "version":  "5.19.17",
-    "date":  "2026-12-19",
-    "note":  "1. 批量出图升级到 v1.5.21（其他工具，快捷键 T084 / 命令 QWE 不变）：高级设置左侧分类标题改为独立灰字标题、不参与选中高亮，并修复「套框图块库 / 图框识别模板」跳转按钮；同步 V1.5.17–V1.5.20 的改进（按批打王 1.6 复刻十项功能、斜图框识别修正、按图签文字自动转正、高级设置导航分组与界面补齐）。",
+    "date":  "2026-12-21",
+    "note":  "1. 修复插件装久后越来越卡：主面板每次重建/关闭时停掉 ToolTip 补提示计时器，旧面板不再被计时器一直拽住；提示扫描连续 8 次无新增（约 4.8 秒）自动停表，鼠标按下时再唤醒。\n2. 修复窗口跟随计时器空转：跟随列表为空时停表。\n3. 修复提示样式定时器每 0.7 秒对已处理窗体重扫的问题。\n4. 修复关闭图纸后事件钩子残留：关闭图纸时摘除命令行横幅、标注归层的文档/数据库事件并移出列表。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.17/TCJH_update_5.19.17.zip",
-    "sha256":  "9066C1C02A0ECB039FE2AAE8B88220D16733C6ACA6C4A78E911AF4A248978E6E",
+    "sha256":  "E1A610187E93EB9BE50BAA33A964E20BE84C4B85523172E713D09C0FE1F61ADE",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "39EABA8E260E3483ED7CB0508A2BB612D390716177947EB8199728CE5A496BBA",
-                      "size":  2821632
+                      "sha256":  "6333C7185C9F08D5A16B738B66CFCEF6F929C58BDC009438E1D5B0540E0246BE",
+                      "size":  2822656
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "A343D4AC18C44C42EF241A45E93E14DC1E6BE412A2419875DB600F3BA6F69CAF",
-                      "size":  86528
+                      "sha256":  "6829EB058A3198C6C1FEAB3E3C79307B0352C42B221377150FD42B6F9AF035AA",
+                      "size":  87040
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "V2QoFcQFnETO4si2Qi4TQhTOFIf/qZMP9xGN63unmtraOLlzxuC/uuRzec+hghL+JcQHeX8nzxmpErCg+diz49uQwvhgg/cL7KRDtXeHjMAes76JePCfFQM4R7yMH/CoSv0ODE5om5hoTUcw3D6SXiQ9ldyZBULzR2LLYbAPOSvB8h9+otOqAQxsEf7iuZq3z4zEU3ojxD7MaWQWpJst8+XHnoov0cYj3OKAFuyCAKNBd3v5n/ua5NNsBNe3V6lTj1lMq4++sTY3QepAmKGXPWoNO5VBNhzNjHsGqx2wuPZcjYX9tuh0OLl443FtvDA4xDgtUYobuBR4Eoj4Vtz63g=="
+    "sig":  "ly73V99SCJN9ChI05XNhgTt2FaJzcwOL7aYqdULns09sXrxZyILR5niv6IFMFiEGz1uP8xJZh2ZmNlDmIb4AUfj41fJf3wOShSohlonPibfutzoWiUxO32HWFApRHNcUXAqwOi5/U/SDmQBerCzVvJBXbvWFXlMA25RdQ9VxHxCOGwFMNJl9tksY2OIVJFU1594Z0me9xaO/BuQ3K9FywJ6Bs/4+XoCVnasI0cRbc5L9nZkE9vngT1ilHMeIfq6OaQWL5k2m3IRGzcw8miT6s6MTzB1mFVmrG/x/RzmFn+krPDkD5IyLbj4+9Okxdv2TcXN9PYgQI4cPK8dOpGZaKA=="
 }
