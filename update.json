@@ -1,9 +1,9 @@
 {
-    "version":  "5.19.17",
+    "version":  "5.19.18",
     "date":  "2026-12-21",
     "note":  "1. 修复插件装久后越来越卡：主面板每次重建/关闭时停掉 ToolTip 补提示计时器，旧面板不再被计时器一直拽住；提示扫描连续 8 次无新增（约 4.8 秒）自动停表，鼠标按下时再唤醒。\n2. 修复窗口跟随计时器空转：跟随列表为空时停表。\n3. 修复提示样式定时器每 0.7 秒对已处理窗体重扫的问题。\n4. 修复关闭图纸后事件钩子残留：关闭图纸时摘除命令行横幅、标注归层的文档/数据库事件并移出列表。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.17/TCJH_update_5.19.17.zip",
-    "sha256":  "E1A610187E93EB9BE50BAA33A964E20BE84C4B85523172E713D09C0FE1F61ADE",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.18/TCJH_update_5.19.18.zip",
+    "sha256":  "8ED89FBEA629010E78E3227E78FEF9BF20F29F72B77B28D527AC0CA3E53B9FF9",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "ly73V99SCJN9ChI05XNhgTt2FaJzcwOL7aYqdULns09sXrxZyILR5niv6IFMFiEGz1uP8xJZh2ZmNlDmIb4AUfj41fJf3wOShSohlonPibfutzoWiUxO32HWFApRHNcUXAqwOi5/U/SDmQBerCzVvJBXbvWFXlMA25RdQ9VxHxCOGwFMNJl9tksY2OIVJFU1594Z0me9xaO/BuQ3K9FywJ6Bs/4+XoCVnasI0cRbc5L9nZkE9vngT1ilHMeIfq6OaQWL5k2m3IRGzcw8miT6s6MTzB1mFVmrG/x/RzmFn+krPDkD5IyLbj4+9Okxdv2TcXN9PYgQI4cPK8dOpGZaKA=="
+    "sig":  "LNm7KVYopHfzrYrDspXidn2yuY8m3paFX6BUSL6Z4bZsMFqAu5tAX8S24yHIpiGfXh34qmXUTZBG5ifZeqaUdVraxcNXD+JRDx+EXUozzb7lsed4MMOOAZicTd9U9Dt/qRV2JWYIF/1HcP4V1TygRIiZ1Cwdaxbf683I4B3f9ioi/c5OLsapo8NEFwHlxq8g/EiNf6bjLhDa3lyhidK5le0gSaODBeP65Q7/QSUwfUxssz62pO3aDRsjGhicoQvGes/DA/NWPaQwWOpmdVWQZYkyiVtFa5dn90EEKKv2rqaphxAVoTHhsJNROf/2IEZ66IZZFEqxmbop2uqaZXUboQ=="
 }
