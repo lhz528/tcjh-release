@@ -1,9 +1,9 @@
 {
     "version":  "5.19.19",
     "date":  "2026-12-21",
-    "note":  "1. 修复插件装久后越来越卡：主面板每次重建/关闭时停掉 ToolTip 补提示计时器，旧面板不再被计时器一直拽住；提示扫描连续 8 次无新增（约 4.8 秒）自动停表，鼠标按下时再唤醒。\n2. 修复窗口跟随计时器空转：跟随列表为空时停表。\n3. 修复提示样式定时器每 0.7 秒对已处理窗体重扫的问题。\n4. 修复关闭图纸后事件钩子残留：关闭图纸时摘除命令行横幅、标注归层的文档/数据库事件并移出列表。",
+    "note":  "1. 继续修“装久了越用越卡”的隐患：保存提示改为按文档记录挂钩，关闭图纸时退订事件并释放引用，不再强引用已关文档和数据库。\n2. 大德输入法（T112）：关闭图纸时退订 7 个文档事件并释放文档引用。\n3. 自动备份窗口跟随计时器：跟随列表为空时停表，不再 120 毫秒空转。\n4. 隐藏分组命令历史/撤销栈上限 200 条；面板宿主销毁时释放拖动/下拉的计时器、Application.Idle 和鼠标钩子。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.19/TCJH_update_5.19.19.zip",
-    "sha256":  "C042B13D4F09CA234E25EF28081D84515E50ED6D80A67441956C82559EBDB129",
+    "sha256":  "338CAE77B19F1351A46C89D8171D199C9CD9CECC2600DDD50D4C609C186A031A",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "l40s8k4+cGrX1pLMk3P70Hb2bPs/ItzTP3RZSuuA7PgtmCuxyco0XQ8IkCWLkNbDSBpZOHYtKq3GBcZRVRYxBQKe1t8Pkn4yAzpkGGe5zaXGi6uRGkFdXqLYvJaDMHmeQKEe97Ua9/wkEOYY3M0o3BVEDlCl59FJlFKmEPcF31b7Ki2rUnfnx1m/lJL6pPs75fLMgq/jLJ1uG0/2rExlwWpAq4lfPV3R8xe9ag25WfBI6hQgH/fLPoq5o4/AhpFnb7gqyYT8/SBx62lC5VgnWY4RMu0wnj0+jckczRdJ712/WgjEZdRAe4Y8WhPqSznFLKj4+LLJGuPCC0u3qH0k4w=="
+    "sig":  "ii6uevs3YFDe9k4NeDFj0ZiUJgV8f460ZNJJiSx+zlBDSNyYn8S7tilasZ0xeO9drD8U2jMTyHqJwGharYrkw4MH6OJBeyHF7Dq/MWoZvVEG6iL92sqVmfP9tslPXbmfuStb59bAbBHaMRnmM13h3/cffmRjZNq5/IJWF0KKpPyGeoA+pIETp8TkrixQSlStoFJmuRcxG5UwSTVFX50/J/3O7kAvjkCWhrNJ2jxlYXMJCdoiBncrNDdx92Mig4M8+WgG25y/2IjsgzDn2cdw2d8NPsoMjd3gTBuYJauVhgD+0SsmFb4mKCKENxi5f7C6u5n6svjCTd+vUn7ftJr+5A=="
 }
