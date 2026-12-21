@@ -1,19 +1,19 @@
 {
-    "version":  "5.19.18",
+    "version":  "5.19.19",
     "date":  "2026-12-21",
     "note":  "1. 修复插件装久后越来越卡：主面板每次重建/关闭时停掉 ToolTip 补提示计时器，旧面板不再被计时器一直拽住；提示扫描连续 8 次无新增（约 4.8 秒）自动停表，鼠标按下时再唤醒。\n2. 修复窗口跟随计时器空转：跟随列表为空时停表。\n3. 修复提示样式定时器每 0.7 秒对已处理窗体重扫的问题。\n4. 修复关闭图纸后事件钩子残留：关闭图纸时摘除命令行横幅、标注归层的文档/数据库事件并移出列表。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.18/TCJH_update_5.19.18.zip",
-    "sha256":  "8ED89FBEA629010E78E3227E78FEF9BF20F29F72B77B28D527AC0CA3E53B9FF9",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.19/TCJH_update_5.19.19.zip",
+    "sha256":  "C042B13D4F09CA234E25EF28081D84515E50ED6D80A67441956C82559EBDB129",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "6333C7185C9F08D5A16B738B66CFCEF6F929C58BDC009438E1D5B0540E0246BE",
-                      "size":  2822656
+                      "sha256":  "EA0D570B23E69CC42E30D056D42617F04F6CC5896BB237F8DEE219087F6A206C",
+                      "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "6829EB058A3198C6C1FEAB3E3C79307B0352C42B221377150FD42B6F9AF035AA",
-                      "size":  87040
+                      "sha256":  "8FE49BD9F352CAA68A884D7DF39147741E5D122DEA08E09DB25865F6DDCA96BF",
+                      "size":  87552
                   },
                   {
                       "path":  "Newtonsoft.Json.dll",
@@ -57,8 +57,8 @@
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
-                      "sha256":  "A3AC68AA6EC528338FA042B5B1C25987D5272D49C7EB37DB77B1BE48DC17DCF9",
-                      "size":  33792
+                      "sha256":  "5697EB603DF40B4FBEC72A86A9A31BD338718FF8AB8F33970319EF4792E5FC38",
+                      "size":  35840
                   },
                   {
                       "path":  "Plugins/Z263Tool.dll",
@@ -67,7 +67,7 @@
                   },
                   {
                       "path":  "Plugins/ZwAutoBak.dll",
-                      "sha256":  "9FAC12BE521A599DE43653AC540AA88476773EB143613986638BFB0B80F2B7FE",
+                      "sha256":  "3CCFF29E3A3958DEF156261BED35E4138E40B59690138F48EA6F043FB3184975",
                       "size":  41984
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "TxXf0ZQCApYW9s7VNQvQMSw40U9dX1n3kfWRO4dkeaplZ8KTo8t2QXwlQdTrnvCF9M9SxATMhMxi5CtZ0EsGGB5SPIjpqDHGoSOzAeAkGZDTzc98Y+uSJAPzTIqj9r0kJiCZ18icGUzT9oRj/RikXK58PQ2f8j1FBWzVNrh78Tk33LwEQh9rcIymS88enBwm9kp/0pz9Rlz4vvL4eJgo4ABBaOON6XjDIEJW88tTASF6BqMJbImjlGitm1ZYaZZc2MhIE6UE/Fee5Z8122maIfnsw7wyGs8pSSbiAnoH2qdcoMYKunmbBBiwg6Tgc9yaT/jBDZwi9FDC6tn9Kkw1/Q=="
+    "sig":  "H6p/MRXu0Qv3NaAYq5H64xXhaBk+ufdsYgXJEjLBu5mt6RvYfzI+16TyewpygfqT50Ozgihcgz6BXIKZKuFKKMGtQAlX2qpzvfNVuaYLqua1ZAPhLHn4YWQN9A8g/0Sp+apMXhiS/6V1Dt9Ib9bXwDMqFjoVr1jAHeDEcuMXEEUvlI5PIV1gLz3NhvTPi2II94ddiDr2SXXMGYcDi4KoPj3LF4ApuZalalwAnn23D98bOiloysFmDKmgm0gdg043Ywy+5yAOXJtJzgdnfUJzlZ9OoC+NXz0jkWl/sLQEBkVTbi+MTld+mRHPhP+3CbMwEZPzrMrRiwdO1Qi2scZq/Q=="
 }
