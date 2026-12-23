@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.19",
-    "date":  "2026-12-21",
-    "note":  "1. 继续修“装久了越用越卡”的隐患：保存提示改为按文档记录挂钩，关闭图纸时退订事件并释放引用，不再强引用已关文档和数据库。\n2. 大德输入法（T112）：关闭图纸时退订 7 个文档事件并释放文档引用。\n3. 自动备份窗口跟随计时器：跟随列表为空时停表，不再 120 毫秒空转。\n4. 隐藏分组命令历史/撤销栈上限 200 条；面板宿主销毁时释放拖动/下拉的计时器、Application.Idle 和鼠标钩子。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.19/TCJH_update_5.19.19.zip",
-    "sha256":  "338CAE77B19F1351A46C89D8171D199C9CD9CECC2600DDD50D4C609C186A031A",
+    "version":  "5.19.20",
+    "date":  "2026-12-23",
+    "note":  "1. 大德输入法升级到 V1.1：普通绘图命令和未列入切中文列表的快捷键（如 LINE、T101）在中文输入状态下自动切回英文，TEXT 等切中文命令行为不变；设置窗口仍为 T112。\n2. 批量出图升级到 v1.5.24（复刻批打王 V1.7 收尾二）：英文图签识别；图号/图名列表头下拉按标签取值；批量编辑图签可按清单比例填写；支持纯文字图签回写与图签迁移；图纸目录分页张数可任意填写；图框预览可重新定位图框块所在图纸。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.20/TCJH_update_5.19.20.zip",
+    "sha256":  "838F2AAEA621487C5A24DC3156A78174E3158B511B4FA2C455565412E7233BB5",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "EA0D570B23E69CC42E30D056D42617F04F6CC5896BB237F8DEE219087F6A206C",
+                      "sha256":  "4B3C7B84488D08D76420989F90DDD395A21B77A157C96A1AD73C7BC4030667FF",
                       "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "8FE49BD9F352CAA68A884D7DF39147741E5D122DEA08E09DB25865F6DDCA96BF",
+                      "sha256":  "02482928AECEB746B231BE40C6B7388768683245FB44389A14155A7D2454DC74",
                       "size":  87552
                   },
                   {
@@ -52,12 +52,12 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "74BFC7BC7518A48DA340388908D435C1B8C53AE374A3211AC6A3450823C58590",
-                      "size":  1518080
+                      "sha256":  "043CB1431A12D28DA737592557D1A7F460C956751D45472A694E7C70F3B1F874",
+                      "size":  1633792
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
-                      "sha256":  "5697EB603DF40B4FBEC72A86A9A31BD338718FF8AB8F33970319EF4792E5FC38",
+                      "sha256":  "02A1421D22E2E6E1750DEBF31AD3693C64FF084CC2BF59978AAC45814C04354E",
                       "size":  35840
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "k8p7jxfZtwYnJrcxhPkRUfh+ra+3HbiJU6cqUqsIMhoQ825Ymg3MpsPpemRQJAoeDv3lWLQNsIvMXHCrNhmUYaDSlIduLfRBzAXuEpFUBGLhjNoYBjOF9fC2yNxxvNSVZ/O62JvN70pM5VZzIZdFh3UGrAnHno8+tBstZ9EV7ERtahoUtukga666FJyBrXxljbgmFX1xDjfhhE90LbpZoeeQt3496yEH849y/QcmIbec6lTZJkqm9yMWvmd4rFxJf4N+RruqCc3U7kTlUQE3aIOb8SRm2IPHJ2LKT9X/HgfzGw13x9SOpCe76ru5w9OuLesQNlBL98DosedXyOsHuw=="
+    "sig":  "nGm+JXx4kYWomExw46sK8tmgRnHqZTOTnm0X+xDaR2KaOpdqUGp5Ejn/s/W88M/UovGjmdu6dFsmk35O1fpK+Ka4Q8dslBWqasbMCwpT7CjATqZc5Xqpx7G0xc+lZCCu4AibcIDK734KzylEPml6Ks7R9d2oWUtXuDd4a28h+ZImUUp5vapSiqUnADeDZlAHM9dhc3g8+JPrQXyA4sxlIefB1k51RMF1OX6WYyKlhgUqAQQscwwcwpMD/76QHY5Lk9RWn141lgSB7H/1w/OeedhIxzKNLfEBMkGqc84l6dYuRBh3QRLx7TUiJVU8E3bs9d/dztKjwQ9HjmAPtWlc+g=="
 }
