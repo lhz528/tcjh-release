@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.20",
+    "version":  "5.19.21",
     "date":  "2026-12-23",
-    "note":  "1. 大德输入法升级到 V1.1：普通绘图命令和未列入切中文列表的快捷键（如 LINE、T101）在中文输入状态下自动切回英文，TEXT 等切中文命令行为不变；设置窗口仍为 T112。\n2. 批量出图升级到 v1.5.24：英文图签识别；图号/图名列表头下拉按标签取值；批量编辑图签可按清单比例填写；支持纯文字图签回写与图签迁移；图纸目录分页张数可任意填写；图框预览可重新定位图框块所在图纸。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.20/TCJH_update_5.19.20.zip",
-    "sha256":  "838F2AAEA621487C5A24DC3156A78174E3158B511B4FA2C455565412E7233BB5",
+    "note":  "1. 批量出图插件升级到 v1.5.25（其他工具，快捷键 T084 / 命令 QWE 不变）：弹窗、提示条、按钮提示、目录模板文件对话框不再出现其它软件名称的字样，统一写「批量出图」。\r\n2. 高清图片绘图仪驱动改名为「批量出图PNG.pc5」「批量出图JPG.pc5」，启动时自动把旧版驱动文件改名（新名已存在则删旧文件），旧配置里保存的旧驱动名自动换成新名，不用重新设置。\r\n3. 大德输入法升级到 V1.3（中望 2024 输入后不切英文问题的修复）。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.21/TCJH_update_5.19.21.zip",
+    "sha256":  "16AB7EEC3B8E9FEAE92BA0AC71E04A8451A28731F6DB93E0EF7B60AB8D6D914C",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "4B3C7B84488D08D76420989F90DDD395A21B77A157C96A1AD73C7BC4030667FF",
+                      "sha256":  "2D84B89BE8D198C5E990950A4A23850DDE0D1D97D1E9DB8F1AC84FB4F93DA352",
                       "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "02482928AECEB746B231BE40C6B7388768683245FB44389A14155A7D2454DC74",
+                      "sha256":  "2129CE4E1E25320EC7B7DB73D32BA12A219DA76E3BE64747621EC587854DC676",
                       "size":  87552
                   },
                   {
@@ -52,12 +52,12 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "043CB1431A12D28DA737592557D1A7F460C956751D45472A694E7C70F3B1F874",
-                      "size":  1633792
+                      "sha256":  "01C4D1B47C7C58657C92064E86AC870EAD3872D0C888927376AA33C9DE893100",
+                      "size":  1634304
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
-                      "sha256":  "02A1421D22E2E6E1750DEBF31AD3693C64FF084CC2BF59978AAC45814C04354E",
+                      "sha256":  "1BE80E961D4AE12E5A33B5068859C0040CFB7599A0AA666EF2FEDF615C8206F3",
                       "size":  35840
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "MlRPC1gS3BWlfwhJLquBKqTpxQW0e819Mg08bpmRWUymhMhxTJSwb0x1DUywfE5ZE7sZtLBHqZ+przAr63WYNXa13rXkD2OYNk+J5Z4+7fDJfVFP6N07oN4/w5chM5FRJleu2i1GC4bXihfDj/W/dv4Q7qi0RqxYh3NPorekAjhJFcrftfP5AfoHD5t0tkJpK4PDXuNc6Ygb9/bi2qUVBYOj5qxyVt74zpPqnoxZL6To1c8EIE5h5VNNL21oyHmtxA92R2q5QX4NYaZZDQ66IdHSz59UntwYMm4+78PJ5QLJF9s3mBoOiCHBEJacqHtXpd6eoSp0sn4Ym8n8rdVZfA=="
+    "sig":  "TTDDSiH8pNLo4K7eJw9o8Pfu0tVMEXsHuPFfjRlyXIYtYgOacyldU0tnGa0Mz+HP8DN1WWpwZnkiC011bIg6QSM29i5uY7+vuexsOUyQf/3vVnY2psb1XuewM3yLRezNSPJvJfKCoaRS0p/9eKMCS6+jp1bi9+vvvjQZUdjOMz1eg+6Ylm3WAsXVKmL3nBWtPqzWaG3IzpqylvMnAa6cvTlahUNWijsAffp00psk7BHAtrTStnwiwzazzWDYj19W1HNVZP8ITWsTnBUU7ung0JfZP7b1CPq4Um0EQpQwwYQbn6fJLYDXlxJ4fh5ZplMOkdHvmJEvLwX0mq++A/uYVQ=="
 }
