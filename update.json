@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.21",
-    "date":  "2026-12-23",
+    "version":  "5.19.22",
+    "date":  "2026-12-30",
     "note":  "1. 批量出图插件升级到 v1.5.25（其他工具，快捷键 T084 / 命令 QWE 不变）：弹窗、提示条、按钮提示、目录模板文件对话框不再出现其它软件名称的字样，统一写「批量出图」。\r\n2. 高清图片绘图仪驱动改名为「批量出图PNG.pc5」「批量出图JPG.pc5」，启动时自动把旧版驱动文件改名（新名已存在则删旧文件），旧配置里保存的旧驱动名自动换成新名，不用重新设置。\r\n3. 大德输入法升级到 V1.3（中望 2024 输入后不切英文问题的修复）。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.21/TCJH_update_5.19.21.zip",
-    "sha256":  "16AB7EEC3B8E9FEAE92BA0AC71E04A8451A28731F6DB93E0EF7B60AB8D6D914C",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.22/TCJH_update_5.19.22.zip",
+    "sha256":  "EB4F359D44AD949B285F722B54658A4FE887775178EC1C1AA7A1D0E53C68D6C8",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "2D84B89BE8D198C5E990950A4A23850DDE0D1D97D1E9DB8F1AC84FB4F93DA352",
+                      "sha256":  "42842F8F692869F6DCF36A0F55EA9F29CE114464C46F644E7A778F6A5F3A1AEA",
                       "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "2129CE4E1E25320EC7B7DB73D32BA12A219DA76E3BE64747621EC587854DC676",
+                      "sha256":  "03940C0333FA9FEDC3762633915789460563B672B853C83966ADD658A0CDB520",
                       "size":  87552
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "01C4D1B47C7C58657C92064E86AC870EAD3872D0C888927376AA33C9DE893100",
-                      "size":  1634304
+                      "sha256":  "3A07ECF0B8CC39D34BDA4643853031020363FFB54D80A4A248395FB7B997A4AC",
+                      "size":  1972224
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "EX1+AMQmOvkBUVhu7EaN9cUpOh293gesaZ2vM3ygYIb5h0FIW3eKPx7o4vqr91FYTkLJnJgcrYH/V1cUFy2gsl49KALKJqWjJcddmmyc5uKC/mQIYSptdbOlslvuum68eh/HAzUVk3rBJG99fhQImAHjtPGdHz1stMtB64QTqSiYefWq6QxWjPH0ltRU6k6qjERVdkqrhwAt9Kltl+aEUtudu7pzBz1UsWa1H/qQFa/VWeZIhxtFhtoDxc4sUZH2Fm9r+BNU+rgY38fZUyQ2v6KjrQl6Bg+/zPiUhUsAMYfqxy2INcV9lAvpAxmy/BoAKyWXw/F+Gn1Abym1wRW9YQ=="
+    "sig":  "ANS6m2J+z35E9t8K+IEyWtSbyFlNimbInGlFSzHlKfvbLLgY6zfAJob4LXHON50eQnzC6IhEA/ZumBKxBpgGaZONZLdMrs/PmdzdGPC284jcx+stywYgW/s75zPepcOoAPLlme5V5oeitVvnR0wAJcJsf8Jr1KcOh0YEtDEPKyOgOkW0uagOKK2aav4ySo0Y8ca3+Eztv7EC7wvDCZ7hVGoZnfbLwLMBnnbMbQJ+3uAgkpCB2RbiOr7zF/nwdm/WJvC6oZNqqmLt4g48gc+ImUsZ6THHr44Vv2/lojno3sgfNStA7cnavHc460mBWhzySXcYs+bAb4I2FQ42j6Bv7Q=="
 }
