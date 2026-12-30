@@ -1,9 +1,9 @@
 {
     "version":  "5.19.22",
     "date":  "2026-12-30",
-    "note":  "1. 批量出图插件升级到 v1.5.25（其他工具，快捷键 T084 / 命令 QWE 不变）：弹窗、提示条、按钮提示、目录模板文件对话框不再出现其它软件名称的字样，统一写「批量出图」。\r\n2. 高清图片绘图仪驱动改名为「批量出图PNG.pc5」「批量出图JPG.pc5」，启动时自动把旧版驱动文件改名（新名已存在则删旧文件），旧配置里保存的旧驱动名自动换成新名，不用重新设置。\r\n3. 大德输入法升级到 V1.3（中望 2024 输入后不切英文问题的修复）。",
+    "note":  "1. 批量出图插件升级到 v1.6.03（其他工具，快捷键 T084 / 命令 QWE 不变）。\r\n2. 修复「改块基点」（T058）后块参照里的属性文字被挪位、与块图形错开的问题：改基点后属性文字保持原位、与块图形对齐；之后用 M 移动块，属性文字照常跟块一起走。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.22/TCJH_update_5.19.22.zip",
-    "sha256":  "EB4F359D44AD949B285F722B54658A4FE887775178EC1C1AA7A1D0E53C68D6C8",
+    "sha256":  "C50B6D928D159D682853E822E3A38ABD3623C24A1091358BAF6413784532FAD0",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "Iy8Z8wcB0aioew72AmzSEI7fGkYI8H4o51HkChRoqMY4pub3wLmoIOn058KzXFrT3eifITiFfwzNnRSTrlRt/kVQZ9k/+Jskjvleqp5wkyFpNqMmELD+5vtDx6C1iCri8o9RpLl29RHe1r+bRSod+ECSAPEN3OVmE7S2TwFe0g3ahuOPt0CCe5iVqVJTtIghqRUmLRsfkvSeVOA6kdSN9U6GkGVnmo1yLlCcPRzrVwjnOaLWFoY/oM36fx7ozBfPsExD/FWzyjbNhb+7oTqOmSIzpwkVUOBuw7UWouffgW5NGHbMM93biGqG9DTz8fdTulmgBnwRCUnYxDVDO1eOkg=="
+    "sig":  "AVb1HYMTr2NvKWmE/ISzlOUHS52gwUnZ6YdKoOlZ0875QdkfYT+QAxihOL7pG+9z2xBqw7Ism472qLtPN/Qnqtmz+IC+ZpvCHqeKjNdPGN8n9YqAfYHQswdrgx7qdT/gIzj9PRvsX7KjVGwUo7NEYwSg8zHce3ejg1eT5j8MsuX4aZ4VSy95bv9eqQ1Rt3mPgejP+K2RCo6nKLQc/uXdZeLVypuAU3luQ2F2yeM5Gy7LsOe1vT/Rs47qDyzoSyKAyJEba7+r3rqeso0BAihJOa2SEBldCJWuji2K0QThjrNSg1cwtlpk9jf0OKrbgJtPD3dPRwh33wPx0titwh677w=="
 }
