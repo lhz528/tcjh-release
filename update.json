@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.22",
+    "version":  "5.19.23",
     "date":  "2026-12-30",
     "note":  "1. 批量出图插件升级到 v1.6.03（其他工具，快捷键 T084 / 命令 QWE 不变）。\r\n2. 修复「改块基点」（T058）后块参照里的属性文字被挪位、与块图形错开的问题：改基点后属性文字保持原位、与块图形对齐；之后用 M 移动块，属性文字照常跟块一起走。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.22/TCJH_update_5.19.22.zip",
-    "sha256":  "C50B6D928D159D682853E822E3A38ABD3623C24A1091358BAF6413784532FAD0",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.23/TCJH_update_5.19.23.zip",
+    "sha256":  "A3199033C69FB6A744638E5E3DCA46F960FBFB38DD9E08A70D7629700F0D31AD",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "42842F8F692869F6DCF36A0F55EA9F29CE114464C46F644E7A778F6A5F3A1AEA",
+                      "sha256":  "EB1E84006D6F88BCC475E9009543437BB11C8B3C5BEFA5524CDA8E337C1FF0F7",
                       "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "03940C0333FA9FEDC3762633915789460563B672B853C83966ADD658A0CDB520",
+                      "sha256":  "D095BCBF532FA27E5303183B152A19FBCA7DE7F894FB04B1F9F845DDCBDC1FA3",
                       "size":  87552
                   },
                   {
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "Y1XCDZFXCy3dV/HZWHD4WKAoLVyPBufzDtnwHeFJxhmDzdJ9YZ9UXxP3e2zmopAGFK45SNFH6JQlmsi8yu5j4T+ouCBg9VJAWeOzvQHB0X29onrO4kjVDVfeVTx58+zvB5QitH6wfvfRTOuaic5SjVzENDUYsYXFyc4ETxx2kRHkqiXLEuuOy6/oj3R5MJCxHzeiWSJCsxzAP914JKY3YwBO8o1uVZUrivNbD04aYVvkBmJNLRynDE6+8jcjacJ8RXSDB+0u+/aoyigsMjvfbk9Yy6++UeCIgMfL21v82nuwalyT58tH61S9Pk3XC5f2GTRaPzthcJXiPMlV/o+XAw=="
+    "sig":  "TXfW+ohc8dQcwQnQoaBp0e9H3g714H+ONNLtodYBPCeeXEefyg5zXE2CW1auKYZtNlDqvdSjfrH4sg8OfmjWYSnB9emdH8zdqM+91+BiUXalgW7e308lx3dQUzn6vYtFm8PGZdlcMwfuh7+QkzMobDuSv5IKSOYlJFi/kdrjP7PfKNXu0Q0CvmIuHA0mLS+O9fD1+XfXmTfwfLup1mXfYjWfhgWhg/gTi22fihiqPRJZjE3uc2SxJ98c1+mji1Uwr/Abw+vH/deR8NdUkhEjfMI0E78QiIRk/yidOYJ2xPNqaq7IhVr/L8JqxXmKK3xUy2QA6nrKwkJA7Fh2+M8CtQ=="
 }
