@@ -1,9 +1,9 @@
 {
     "version":  "5.19.23",
     "date":  "2026-12-30",
-    "note":  "1. 批量出图插件升级到 v1.6.03（其他工具，快捷键 T084 / 命令 QWE 不变）。\r\n2. 修复「改块基点」（T058）后块参照里的属性文字被挪位、与块图形错开的问题：改基点后属性文字保持原位、与块图形对齐；之后用 M 移动块，属性文字照常跟块一起走。",
+    "note":  "1. 修复「线型替换」（快捷键 T082）改不到块中块和嵌套块的问题：框选块参照后，块里嵌套的块参照（包括多重插入块里的块参照）现在也会按同线型一起修改线型比例。",
     "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.23/TCJH_update_5.19.23.zip",
-    "sha256":  "A3199033C69FB6A744638E5E3DCA46F960FBFB38DD9E08A70D7629700F0D31AD",
+    "sha256":  "92000386452719839B060EDAE107514F48C55AF9E67464C1363E0F1D503D1DA3",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "DUeTn/w8M223URR9d3hE1NHY0apIx+FfTArweozG+tD07f5lE6fR27YNnkISaHyvpk2l9xQbB0e4fD8glzoJQ7p5piqbSywooAU6nV8/gqu8FITwiS2z6xCA0EIWiqTrQcVWSKJc5E74jSgLXGQ4DmDtYd9zzEA5R3ywlXFPtpq/AeS0AKYuVOkYcm30vp8jEbm5oaqyKpumcrxOIJAvBU0E8KK8qoY3mJNaxldMKfVtwXfT7FHPnm0OLKWJNeaZi6ORIWaVLqpnMxMJz5LPkivlSHXKV0zDPJZ0Cycclsr4uagGovd14u+hTABnTlL0OMkT/vciKZWcSvB7SgJYbA=="
+    "sig":  "CjmvPQXDbZX080SRahgZK4tBAi1xs2uzXaRn5xBdxZ4Mp2hwE3zX+lMPTHHYyPqyUT6pc/HaCq74m33D/t/rC9wJ8x/LT8QsmhhaGcFOufQnHDsSVPg4+sNA+3JhQJJ1epM7xW14coJfgKO8a0aUFKhHIosyzdbtkO5H9lsZ0Fi+X86wkXMuX0sY+vUROFk6OVXnbR8dckQAkQkxzegd6O4AOE665u7XE8IJhol2RQw/J733E3xBAUgmRtTKgxuzbT72YHXZkOMZn0XkneI0VMDzdHQxFGafwqJptnKiuQl/wPbfZl/s/c9yWmpVKdGNOS0kZtiCTUx0RhtlyMRT1Q=="
 }
