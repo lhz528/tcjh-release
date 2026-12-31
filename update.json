@@ -1,18 +1,18 @@
 {
-    "version":  "5.20.00",
+    "version":  "5.20.01",
     "date":  "2026-12-31",
-    "note":  "1. 批量出图插件升级到 v1.6.04：高级设置 → 打印与分流新增「图框颜色打印方式」，可选「图框按实际颜色」（默认）或「图框按黑白打印」。选按黑白打印后，出图时只把当前图框（图框块内所有图元、嵌套图块、图签属性文字、图框边框线）临时压成黑白印出，图纸其它内容保持原色，出图完成后自动还原，不改原图；PDF 导出、图片 / EPS 导出和直接打印均有效；该开关随配置包导入导出一起迁移。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.20.00/TCJH_update_5.20.00.zip",
-    "sha256":  "68A2FF064D92A4DA5F446D5EBA17D3570DECB2345595338720711BF6CE8A3F8B",
+    "note":  "1. 批量出图插件升级到 v1.6.05：「图框按黑白打印」现在以图框矩形为界，图框范围内所有图元都会一起临时压成黑白印出，包括与图框不在同一个块的图签、图名、图号等文字，标注（尺寸线、尺寸界线、文字、箭头），引线、表格线与其它图形；标注按标注样式的线 / 界线 / 文字三色统一压黑后重生成，出图完成后恢复原值；图框以外的图元保持原色，不改原图颜色、不改标注样式；「图框按实际颜色」与之前行为一致。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.20.01/TCJH_update_5.20.01.zip",
+    "sha256":  "2F7BDEB28359B4E6D63029E3C819B20340BA2D120BD3B485E45F26373EE870C1",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "3BCCFAFE9A6C3959653973D1997AD2CD4F8D040DCA0D1F28F762CE0EBD63F138",
+                      "sha256":  "4BC2F2CB40560455BE1EDF4E5F0EE6CD7D4D8F0D24220BD630108E384B8A47C0",
                       "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "360473FF55B012F0CE819222B5DEFC3887DAF64B604D9E8F9E995ACF1107E9E7",
+                      "sha256":  "FD3D0A87FA4837D71F84541B96004ACADF85D01E23C1E32D6C4508870C272D1E",
                       "size":  87552
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "949E4DA9306E4E66D8A4B7480FF1C8E5E7F4A382FDC12DB3ACF9DFF8CC23F6CD",
-                      "size":  1975296
+                      "sha256":  "1852F1A64EBCC172D77F948DE75152C8709307915337F46BC3EFEDD4B757DF10",
+                      "size":  1977856
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "FyRtjHnvk3RrzRs9rs/8THqai2ZkkwHoBa9IUsqtAgx90z9vmi3cFO7I4cmCJ7JMikrp6f3HXSk9IF2qx2z0pRktXv7nh3Ky7St96kXTAR3c8A0b/vVjUOmd9PWZxp7FZkVy63ZZzWiFqgt5y1/r4rCtjpmx134qHjw6hCTqvlGQXO9p5oYuKySE6N1m2y3e5Xjyb/PPn1J2WzliF7dl+FurxTuPdk14/wOi1v7YDy7Z7vzWP9fTuKzzzqd5A5m84FkngVLmUkXA311m4eMun/HeC2W1tQh2dZjCPR+G9WeORuXA5fjikuoRDqFTvPSE2scKpblLIlqZj1mokjZzww=="
+    "sig":  "qV8H+ChHH5jOzMLLOpZRKV/nQcyJR3aLo/ri4kHkBrraQoU1xPQVdcNpLGda6kUBgoV9E+pwH7mv3yf9JOLi09L/Hxd29M+ZLKwChnUVUasw40VXWxSVNaka3wzzDYl31OuwthD2DE2K4v2gzF3CebVCYCf1Fe80jENfIGbI8+nhG5CRRoWgb/y7FfRM4MRzTd9VXZYCIBNXAONBduTUu8wCvmUIcMo1OO+e+uVitvJ2RNV1USz+9dTiet2EA45Bv5Q9SxsAVV/2AxQE3bQxTWUMyBJRlihFPA3fFdDvwNFtsjCe69DpfB8TC4t+CUKKllJUz3KiZuyNO8MxotB20Q=="
 }
