@@ -1,18 +1,18 @@
 {
-    "version":  "5.19.23",
-    "date":  "2026-12-30",
-    "note":  "1. 修复「线型替换」（快捷键 T082）改不到块中块和嵌套块的问题：框选块参照后，块里嵌套的块参照（包括多重插入块里的块参照）现在也会按同线型一起修改线型比例。",
-    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.19.23/TCJH_update_5.19.23.zip",
-    "sha256":  "92000386452719839B060EDAE107514F48C55AF9E67464C1363E0F1D503D1DA3",
+    "version":  "5.20.00",
+    "date":  "2026-12-31",
+    "note":  "1. 批量出图插件升级到 v1.6.04：高级设置 → 打印与分流新增「图框颜色打印方式」，可选「图框按实际颜色」（默认）或「图框按黑白打印」。选按黑白打印后，出图时只把当前图框（图框块内所有图元、嵌套图块、图签属性文字、图框边框线）临时压成黑白印出，图纸其它内容保持原色，出图完成后自动还原，不改原图；PDF 导出、图片 / EPS 导出和直接打印均有效；该开关随配置包导入导出一起迁移。",
+    "zip":  "https://github.com/lhz528/tcjh-release/releases/download/v5.20.00/TCJH_update_5.20.00.zip",
+    "sha256":  "68A2FF064D92A4DA5F446D5EBA17D3570DECB2345595338720711BF6CE8A3F8B",
     "files":  [
                   {
                       "path":  "TCJH.Core.dll",
-                      "sha256":  "EB1E84006D6F88BCC475E9009543437BB11C8B3C5BEFA5524CDA8E337C1FF0F7",
+                      "sha256":  "3BCCFAFE9A6C3959653973D1997AD2CD4F8D040DCA0D1F28F762CE0EBD63F138",
                       "size":  2823680
                   },
                   {
                       "path":  "TCJH.UI.dll",
-                      "sha256":  "D095BCBF532FA27E5303183B152A19FBCA7DE7F894FB04B1F9F845DDCBDC1FA3",
+                      "sha256":  "360473FF55B012F0CE819222B5DEFC3887DAF64B604D9E8F9E995ACF1107E9E7",
                       "size":  87552
                   },
                   {
@@ -52,8 +52,8 @@
                   },
                   {
                       "path":  "Plugins/PDW.Plugin.dll",
-                      "sha256":  "3A07ECF0B8CC39D34BDA4643853031020363FFB54D80A4A248395FB7B997A4AC",
-                      "size":  1972224
+                      "sha256":  "949E4DA9306E4E66D8A4B7480FF1C8E5E7F4A382FDC12DB3ACF9DFF8CC23F6CD",
+                      "size":  1975296
                   },
                   {
                       "path":  "Plugins/SSSRF.dll",
@@ -86,5 +86,5 @@
                       "size":  1721
                   }
               ],
-    "sig":  "pb7DOhasDgQQRfJjf2VDv8/8izXZFvLZakiv+Kc+QjH9E5dSbRCUxJnzIU/xGbpEKYteV6unyVPZ+tujl+sryrZlCYrDVeWP0bR3TFlBLU0/lyTXAbskuEXChI/xpkXZFBSj9qyGaTMx7KUYDRmNTRwZk/n0tRYjfQGhnHP+FmanCYXoi1jNYGeZsbQeOCFL4Psbhq9Z4qGLhJNISxg8clDP9M2DsqnJwMYeAL4DbVAmpUMu5bVEiiGBNe2xf7Jnw0WMJpf9zSvDwDkOlbl6cChubC31GJAABjNjxFqYvTx8kmaVcAcyaCg9K9B0s0+WtjsH7F2GNAyhIqR45Fk5sA=="
+    "sig":  "MUyysH7LGxEww8IQ1qWxnddZBnVPf+bZPMNxGb8hSNUqgyh628TweE5yH9Jk1jrUmrBcH0BjvP2cmto6IsmEB3TNYJwfMgUWLCl17SatvfkG7jkCW7U1e64YQDVwCT1jobjA6UnB46taBxH8PfBN0Ma05jn9pPdOC0FEi7MyhRHcgmey++ml2ktW45CvvKKpyTRgAQA42HPEFH7qj3t5IWWj5yI4qdUIYwZmQ2FVrzftyfXxff9pq1UfqoqNP7pQK8uG7GY8GydqHjhjsLL3x8Y0FnnrMDfH2NA7psKEhk8h0WoYt01O6rgRde1RJ2ehHMNCcmbft6sXji2CkDQcxA=="
 }
